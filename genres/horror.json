@@ -419,8 +419,8 @@
   },
   {
     "id": "trakt-horror-av-clubs-24-hours-of-horror-with-a-dozen-of-the-genres-freshest-voices-a-v-club-s-24-hours",
-    "title": "Fresh Horror Voices",
-    "url": "sp1ti/lists/a-v-club-s-24-hours-of-horror-with-a-dozen-of-the-genre-s-freshest-voices",
+    "title": "Modern Horror",
+    "url": "anneandsean2016/lists/modern-horror-2000-2017",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
@@ -490,7 +490,6 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1970,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/13287133eaf8b55948d6c59a.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/99ea3a4e757d2f56f1de7a9a.json"
   },
@@ -512,7 +511,6 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1970,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/be6e332a5b07a39f04a1e15b.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1e49360438bc9563ba75b3e7.json"
   },

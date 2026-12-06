@@ -397,8 +397,8 @@
   },
   {
     "id": "trakt-holiday-lifetime-christmas---2023-lifetime-christmas-2023",
-    "title": "Lifetime Christmas 2023",
-    "url": "crossoverenserie/lists/lifetime-christmas-2023",
+    "title": "Lifetime Christmas Movies",
+    "url": "mzdiobolik/lists/lifetime-christmas-movies",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
@@ -464,7 +464,7 @@
   {
     "id": "trakt-holiday-halloween-films-halloween-films",
     "title": "Halloween Films",
-    "url": "arachn0id/lists/halloween-films",
+    "url": "petermesh/lists/halloween-related-movies",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,

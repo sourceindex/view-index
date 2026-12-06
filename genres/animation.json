@@ -236,7 +236,6 @@
     "catalogType": "traktTv",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/00f315e07642efda0f8944c2.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ecc7a61d2cba52c9fd566866.json"
   },

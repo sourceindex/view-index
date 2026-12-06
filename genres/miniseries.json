@@ -34,8 +34,8 @@
   },
   {
     "id": "trakt-miniseries-short-movies-miniseries-great-short-movies-mini-series",
-    "title": "Short Movies & Mini-Series",
-    "url": "benfranklin/lists/great-short-movies-mini-series",
+    "title": "Top-Rated Mini-Series",
+    "url": "xilfneps/lists/200-top-rated-mini-series",
     "catalogType": "traktTv",
     "traktSortBy": "random",
     "minRating": 57,

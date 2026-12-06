@@ -277,11 +277,10 @@
   {
     "id": "trakt-scifi-my-most-favorite-science-fiction-movies-my-most-favorite-science-fiction-movies",
     "title": "Sci-Fi Classics",
-    "url": "benfranklin/lists/my-most-favorite-science-fiction-movies",
+    "url": "tuesdaysgone5150/lists/classic-sci-fi",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c32137988c707e0f86a43f74.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/27e6e503c12be792eca6b6ba.json"
   },
@@ -309,8 +308,8 @@
   },
   {
     "id": "trakt-scifi-dublin-sci-fi-film-festival-2018-dublin-sci-fi-film-festival-2018",
-    "title": "Festival Sci-Fi Picks",
-    "url": "philrivers/lists/dublin-sci-fi-film-festival-2018",
+    "title": "Critics' Favorite Sci-Fi",
+    "url": "nileshr/lists/rotten-tomatoes-best-sci-fi-movies-of-all-time",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,

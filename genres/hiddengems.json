@@ -105,7 +105,6 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/22bdb5467475c1bd7856c91f.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/46c149205f88397b82e5e7fa.json"
   },
@@ -156,7 +155,7 @@
   {
     "id": "trakt-hiddengems-underrated-and-underseen-90s-horror-movies-underrated-and-underseen-90s-horror-movies",
     "title": "The '90s Horror You Missed",
-    "url": "philrivers/lists/underrated-and-underseen-90s-horror-movies",
+    "url": "moonkodi/lists/90s-horror",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
@@ -193,7 +192,6 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a90f5d6224b3240d4be3a09d.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9b796b7c62d359190ad197ad.json"
   },

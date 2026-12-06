@@ -321,11 +321,10 @@
   {
     "id": "trakt-comedies-ealing-studios-comedy-collection-1947-1957-ealing-studios-comedy-collection-1947-1957",
     "title": "British Comedies",
-    "url": "del74/lists/ealing-studios-comedy-collection-1947-1957",
+    "url": "majeed_pk/lists/classic-british-comedy-films",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ede8a62b9453e483ef80d732.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f9a10461b8dee596a541eef0.json"
   },
