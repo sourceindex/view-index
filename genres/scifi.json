@@ -280,9 +280,7 @@
     "url": "tuesdaysgone5150/lists/classic-sci-fi",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
-    "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c32137988c707e0f86a43f74.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/27e6e503c12be792eca6b6ba.json"
+    "minRating": 57
   },
   {
     "id": "trakt-scifi-robots-and-artificial-intelligence-robots-and-artificial-intelligence",
@@ -314,7 +312,7 @@
     "traktSortBy": "random",
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1599cd0a6fa260dbcfafa4a5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/217eaf4697df47df519a3e83.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/72f7fcc03ed59f64f0bd3d4e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/99e792d4678c785e9fac66bc.json"
   }
 ]

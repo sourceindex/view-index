@@ -425,8 +425,8 @@
     "traktSortBy": "random",
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7f4a31435add5a7513a27955.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6a781c62f51bad8eab9add84.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/642a5922baff679c4f5f77c8.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/41e19d63418ec10842cb043d.json"
   },
   {
     "id": "trakt-horror-horror-movies-380-picks-horror-movies",
@@ -491,7 +491,7 @@
     "traktSortBy": "random",
     "minRating": 57,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/13287133eaf8b55948d6c59a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/99ea3a4e757d2f56f1de7a9a.json"
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/efab769c90f6f67e600d292b.json"
   },
   {
     "id": "trakt-horror-haunted-house-haunted-house",
@@ -512,7 +512,7 @@
     "traktSortBy": "random",
     "minRating": 57,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/be6e332a5b07a39f04a1e15b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1e49360438bc9563ba75b3e7.json"
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/84252d02cc0db2f96ff85d5c.json"
   },
   {
     "id": "trakt-horror-from-blockbuster-to-netflix-slashers-in-the-21st-century-2000-2019-from-blockbuster-to-net",

@@ -106,7 +106,7 @@
     "traktSortBy": "random",
     "minRating": 57,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/22bdb5467475c1bd7856c91f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/46c149205f88397b82e5e7fa.json"
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d4c5c1cd17f1cd0eb6f84a7b.json"
   },
   {
     "id": "trakt-hiddengems-90s-horror-cults-90s-horror-cults",
@@ -159,9 +159,7 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/30f3f5069d9f8220abbbb82f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2762125abae9f98f7ead0937.json"
+    "minYear": 1980
   },
   {
     "id": "trakt-hiddengems-the-best-underrated-black-movies-the-best-underrated-black-movies",
@@ -193,7 +191,7 @@
     "traktSortBy": "random",
     "minRating": 57,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a90f5d6224b3240d4be3a09d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9b796b7c62d359190ad197ad.json"
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/46b7c1439d6da4bd1e978ea8.json"
   },
   {
     "id": "trakt-hiddengems-2000s-horror-cult-2000s-horror-cult",
