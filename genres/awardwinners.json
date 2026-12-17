@@ -17,7 +17,9 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1970
+    "minYear": 1970,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ec4a7f7c9d4a6cd5ccbc847d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0838bb21cbc7e7ea4c36d354.json"
   },
   {
     "id": "trakt-awardwinners-academy-award-winners-for-best-cinematography-academy-award-winners-for-best-cinematograph",
