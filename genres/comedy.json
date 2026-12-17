@@ -324,7 +324,9 @@
     "url": "majeed_pk/lists/classic-british-comedy-films",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
-    "minRating": 57
+    "minRating": 57,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6dde33033730c21cdbc66fc3.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c90f5e686f2b6a8c8bf6bbab.json"
   },
   {
     "id": "trakt-comedies-ausnz-drama-comedy-aus-nz-drama-comedy",
