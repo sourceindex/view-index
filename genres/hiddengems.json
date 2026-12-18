@@ -159,7 +159,9 @@
     "catalogType": "traktMovie",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1980
+    "minYear": 1980,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/23ae378946f0de05708ccd92.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a558357181b832b47dfb01cf.json"
   },
   {
     "id": "trakt-hiddengems-the-best-underrated-black-movies-the-best-underrated-black-movies",
