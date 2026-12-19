@@ -39,7 +39,9 @@
     "catalogType": "traktTv",
     "traktSortBy": "random",
     "minRating": 57,
-    "minYear": 1990
+    "minYear": 1990,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5d60d160043cc9c30bad336b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3d181593fcf7304f09492e59.json"
   },
   {
     "id": "trakt-miniseries-hbo-limited-series-hbo-shows",

@@ -280,7 +280,9 @@
     "url": "tuesdaysgone5150/lists/classic-sci-fi",
     "catalogType": "traktMovie",
     "traktSortBy": "random",
-    "minRating": 57
+    "minRating": 57,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/81db144e8c714d0a4dec2f3a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7fc74bad959e826680088133.json"
   },
   {
     "id": "trakt-scifi-robots-and-artificial-intelligence-robots-and-artificial-intelligence",
