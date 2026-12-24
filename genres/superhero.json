@@ -1,123 +1,79 @@
 [
   {
-    "id": "trakt-superhero-marvel-cinematic-universe-timeline-marvel-cinematic-universe-timeline",
-    "title": "Marvel Cinematic Universe",
-    "url": "geekritique/lists/marvel-cinematic-universe-timeline",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a86987a8fe49343a52b325ed.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3170937dbc4871644ce6a791.json"
-  },
-  {
-    "id": "trakt-superhero-x-men-universe-x-men-universe",
-    "title": "X-Men Universe",
-    "url": "donxy/lists/x-men-universe",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9ad24a42c44b14ad37d1c3ae.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f4a9d2688eca36087c1579ac.json"
-  },
-  {
     "id": "trakt-superhero-marveldccomic-adaptations-marvel-dc-comic-adaptations",
     "title": "Comics Brought to Life",
     "url": "benfranklin/lists/marvel-dc-comic-adaptations",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/cfdafdb12fe0a18e90938cdf.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ec53d89e4eebd167cf83cf0d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8115bcf661e1dbb07b943c06.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8115bcf661e1dbb07b943c06.json"
   },
   {
     "id": "trakt-superhero-marvel-animated-marvel-animated",
     "title": "Marvel in Animation",
     "url": "donxy/lists/marvel-animated",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7081e563b749864b124dacf4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9592da0c06cd1c992d7ea597.json"
-  },
-  {
-    "id": "trakt-superhero-dc-comics-dc-comics",
-    "title": "DC on Screen",
-    "url": "movistapp/lists/dc-comics",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9351351a98eb7316da7b489a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/33c250fc91f040a022685868.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/425a24fef24d66a821ac8a83.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/425a24fef24d66a821ac8a83.json"
   },
   {
     "id": "trakt-superhero-marvel-and-dc-marvel-and-dc",
     "title": "Marvel & DC",
     "url": "donxy/lists/marvel-and-dc",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d6ff153c0c389879307e44aa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6ebc4ad2efb018e64a9883c4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a49326fabdc868ab0baf0fa8.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a49326fabdc868ab0baf0fa8.json"
   },
   {
     "id": "trakt-superhero-superhero-films-superhero-films",
     "title": "Heroes on the Big Screen",
     "url": "marzipan-pie/lists/superhero-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ea52d0562e3c5f0f5e74b51f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f161dd491ac8a9d44af50e20.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6f005c864ba0f02f35e79053.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6f005c864ba0f02f35e79053.json"
   },
   {
     "id": "trakt-superhero-superhero-superhero",
     "title": "Superpowered Stories",
     "url": "caspian024/lists/superhero",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bb6ab789fe5bff888c7a95b1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cd5889f7fda830ad94145601.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e41a4e447f6ff394bf811675.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e41a4e447f6ff394bf811675.json"
   },
   {
     "id": "trakt-superhero-marvel-tv-series-marvel-tv-series",
     "title": "Marvel Series",
     "url": "arachn0id/lists/marvel-tv-series",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6f68a7a4fb34444ae9d8e076.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/edace8cd3c6b30bac615c8de.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7826b87a42151e6f66e33b9b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7826b87a42151e6f66e33b9b.json"
   },
   {
     "id": "trakt-superhero-my-marvel-comics-movies-and-series-my-marvel-comics-movies-and-series",
     "title": "Marvel Movies & Series",
     "url": "grendelcrusher/lists/my-marvel-comics-movies-and-series",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9a6161277676f3645652bef0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/606352a314ee8044fadbedcc.json"
-  },
-  {
-    "id": "trakt-superhero-marvel-dc-comic-adaptations-marvel-dc-comic-adaptations",
-    "title": "Comic Adaptations",
-    "url": "hulkhorgen/lists/marvel-dc-comic-adaptations",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/691080919b528e3daf35bcfd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4ce7e0f91bcc6948d47850c9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e4d1b1b14c90cc9daa15632e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e4d1b1b14c90cc9daa15632e.json"
   }
 ]

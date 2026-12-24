@@ -6,205 +6,205 @@
     "catalogType": "traktMovie",
     "traktSortBy": null,
     "inPlace": true,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/afeed6e3bbb19244360408ea.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/007194cca3a3029826a3d2f0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/dff0ea4d1fb1bc2f44ccd2ed.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/dff0ea4d1fb1bc2f44ccd2ed.json"
   },
   {
     "id": "trakt-revenge-movies",
     "title": "Payback Time",
     "url": "kayaaron13/lists/revenge-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6625cc6fe712547be3326567.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/bc6d4cbccb01de6841473ec5.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2ad7b75c9520a24afe7ae72f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2ad7b75c9520a24afe7ae72f.json"
   },
   {
     "id": "trakt-comedy-movies-garycrawfordgc",
     "title": "Comedy Movies: Top Picks",
     "url": "garycrawfordgc/lists/comedy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/185bfc301fa4ab89ed7b876e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/12ed961e11e37803f6afd585.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c476ef8727726deb2dc73a3f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c476ef8727726deb2dc73a3f.json"
   },
   {
     "id": "trakt-thriller-movies-garycrawfordgc",
     "title": "Thriller Movies: Top Picks",
     "url": "garycrawfordgc/lists/thriller",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1b3650b09700e0acd27c44f7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/09fb710dc579f8db4f0b8c1d.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6a286817d8680092e455486a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6a286817d8680092e455486a.json"
   },
   {
     "id": "trakt-sci-fi-movies-garycrawfordgc",
     "title": "Sci-Fi Movies: Top Picks",
     "url": "garycrawfordgc/lists/sci-fi",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e53bfd48e309ffc3b910dbd5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/044b91fd1ccf854c296fafd9.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a05cb8d62d67ddbcec70e91a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a05cb8d62d67ddbcec70e91a.json"
   },
   {
     "id": "trakt-conspiracy-theories",
     "title": "Conspiracy Theories",
     "url": "kayaaron13/lists/conspiracy-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7c318d6ce63f0e1ee9822487.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/df4c668d535fea73593c5bc9.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f1e6390052dd3eccbd896105.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f1e6390052dd3eccbd896105.json"
   },
   {
     "id": "trakt-survival-movies",
     "title": "Survival Movies",
     "url": "kayaaron13/lists/survival-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2b178ca25c00b503454e0787.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9a66d0c30ced15192b0ddf09.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a93b3b7f4782cf5bae4233b6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a93b3b7f4782cf5bae4233b6.json"
   },
   {
     "id": "trakt-comfort-movies",
     "title": "Your Comfort Watch",
     "url": "kayaaron13/lists/comfort-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/10c2fe802c978ce67f5cbfd3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/33110d852541f3ace7ae11bd.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/94816db7bc1e4677df9d7c5b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/94816db7bc1e4677df9d7c5b.json"
   },
   {
     "id": "trakt-top-bank-robbery-movies",
     "title": "Top Bank Robbery Movies",
     "url": "kayaaron13/lists/ranker-top-bank-robbery-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0d4b6b14cf820eb55f4f3d34.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/619ae9229e1fb53ebbbc192c.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d914b9643965bd0a0215bdbb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d914b9643965bd0a0215bdbb.json"
   },
   {
     "id": "trakt-cult-classics",
     "title": "Cult Classics",
     "url": "kayaaron13/lists/cult-classics",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5d7c414ad8854e7140da5f05.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/61bff9a6169b8ca126a225ac.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6c35946a213ff8fa46ea3f65.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6c35946a213ff8fa46ea3f65.json"
   },
   {
     "id": "trakt-crazy-plot-twists",
     "title": "Crazy Plot Twists",
     "url": "hdlists/lists/crazy-plot-twists",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/94debc7ea31d362f7abc7000.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/50a1560d8db699bc96338656.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/19e72fa2c331898821d09261.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/19e72fa2c331898821d09261.json"
   },
   {
     "id": "trakt-vacations-gone-wrong",
     "title": "Vacations Gone Wrong",
     "url": "kayaaron13/lists/vacations-gone-wrong",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a3bb6baf10721975c09f3125.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0359d815a37b4bfff52c8397.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7669adc7cc876acfe5d9f69b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7669adc7cc876acfe5d9f69b.json"
   },
   {
     "id": "trakt-movies-that-benefit-from-multiple-viewings",
     "title": "Watch More Than Once",
     "url": "kayaaron13/lists/movies-that-benefit-from-multiple-viewings-copy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c21d7016d5de1a83c1f16f7c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e81149aa9530aef9456aefa6.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5ac0d8555c67c10ed10a06c4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5ac0d8555c67c10ed10a06c4.json"
   },
   {
     "id": "trakt-romantic-comedy-movies-new",
     "title": "Romantic Comedies",
     "url": "bsbimalbose/lists/new-romantic-comedy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0d88f09556bf244e77418022.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f28ea86dd835d0c94dd3a185.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/66553b23a580ac9c9d0dee28.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/66553b23a580ac9c9d0dee28.json"
   },
   {
     "id": "trakt-best-of-the-best",
     "title": "Top-Shelf Cinema",
     "url": "aledd/lists/top-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/07b4003ab95402dfc080c5b7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/82daf7ba720cad57f77e154f.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d9eee955a078863aba105e07.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d9eee955a078863aba105e07.json"
   },
   {
     "id": "trakt-comedy-movies",
     "title": "Need a Good Laugh?",
     "url": "movistapp/lists/comedy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/972035020693e1c110221b50.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/da65b1c04d39e0a94c1d93bf.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ed6012ab0e355daee559df5e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ed6012ab0e355daee559df5e.json"
   },
   {
     "id": "trakt-top-rated-crime-films",
     "title": "Top Rated Crime Films",
     "url": "hdlists/lists/crime-movies-top-rated-from-1980-to-today",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/53b0044c2f647218b7aa7b36.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b3ad2ed2c864ac33b206a537.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2ee00ad7b78fca8a509d8cf1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2ee00ad7b78fca8a509d8cf1.json"
   },
   {
     "id": "trakt-mystery-thrillers",
     "title": "Mystery Thrillers",
     "url": "hdlists/lists/mystery-movies-top-rated-from-1980-to-today",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/47c2fe453b28e5aec9faad0c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6718e6fbbcd9f6aad9dc3bb5.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2c30e11f1dca644f4f921dfc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2c30e11f1dca644f4f921dfc.json"
   },
   {
     "id": "trakt-crime-movies",
     "title": "Criminally Good Cinema",
     "url": "garycrawfordgc/lists/crime",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1ea88310a8969aff1d297c2d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1ccfbd9e3bb19430eab5a2ef.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1d47f58985039ad4fc6e912c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1d47f58985039ad4fc6e912c.json"
   },
   {
     "id": "trakt-laughs-and-laughter",
     "title": "Comedy Through the Years",
     "url": "hdlists/lists/comedy-movies-top-rated-from-1960-to-today",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/916f6c1f75bfc27bdc51dd0a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/33e82035820964e570abc5e9.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/35734bd6d680a641e6935e6f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/35734bd6d680a641e6935e6f.json"
   },
   {
     "id": "trakt-family-favorites",
     "title": "Family Favorites",
     "url": "hdlists/lists/family-movies-top-rated-from-1980-to-today",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5406209dd1271627bc3a9ff3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3f4220b188bd0bfd5a01a1f6.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e85f89f4caf2791e00e1a0c5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e85f89f4caf2791e00e1a0c5.json"
   },
   {
     "id": "trakt-2000s-movies",
     "title": "Back to the 2000s",
     "url": "shambler74/lists/00s-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e9373186c877d4e3b08b1006.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7593b9c8945d7ea241339ee5.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e1a2109f5d4a4dfa91196b45.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e1a2109f5d4a4dfa91196b45.json"
   },
   {
     "id": "trakt-90s-classics",
     "title": "90s Classics",
     "url": "shambler74/lists/90s-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3e480484482aa9688e09b703.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5a690ee865a0562f61cb8b16.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/83229a5ff06ca35316e4dfca.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/83229a5ff06ca35316e4dfca.json"
   }
 ]

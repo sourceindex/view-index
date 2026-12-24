@@ -4,307 +4,230 @@
     "title": "Today's Top Picks for You",
     "url": "majeed_pk/lists/foreign-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ea1c2c22daeed769f6a08bd9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/76fdeca0265cb28f612b2d21.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4d2be36a2e5e79f05f4d41ef.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4d2be36a2e5e79f05f4d41ef.json"
   },
   {
     "id": "trakt-foreign-the-j-film-pow-wows-top-100-favorite-japanese-films-the-j-film-pow-wow-s-top-100-favorite-",
     "title": "Japanese Cinema Essentials",
     "url": "sp1ti/lists/the-j-film-pow-wow-s-top-100-favorite-japanese-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a614773131886c9db7b0a6ac.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3dfa33a904fded6335636299.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/39258702831810ba9f6df0e5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/39258702831810ba9f6df0e5.json"
   },
   {
     "id": "trakt-foreign-japanese-dramas-japanese-dramas",
     "title": "Japanese Dramas",
     "url": "xscaredycat/lists/japanese-dramas",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d8928c79d993cb83e3e7b515.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2480d2850d23180b753fb61b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/713c2f5782992450a87c380f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/713c2f5782992450a87c380f.json"
   },
   {
     "id": "trakt-foreign-100-best-films-of-world-cinema---empire-magazine-100-best-films-of-world-cinema-empire-mag",
     "title": "World Cinema Essentials",
     "url": "majeed_pk/lists/100-best-films-of-world-cinema-empire-magazine",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a925d0566848c546fde070be.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ed361335d0a18d344c8f7b7c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4556b5125d47b7424a0ff324.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4556b5125d47b7424a0ff324.json"
   },
   {
     "id": "trakt-foreign-directory-of-world-cinema-italy-directory-of-world-cinema-italy",
     "title": "Italian Cinema",
     "url": "sp1ti/lists/directory-of-world-cinema-italy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/dbc41c1f35d29c6375ff4917.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/237a4aec05b20e56f6043774.json"
-  },
-  {
-    "id": "trakt-foreign-directory-of-world-cinema-american-independent-directory-of-world-cinema-american-independ",
-    "title": "American Indies",
-    "url": "sp1ti/lists/directory-of-world-cinema-american-independent",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/76f90612cf2c61e3c36008a0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/531115baf818afd375d13ca9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a232507d86b70b8091e0b278.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a232507d86b70b8091e0b278.json"
   },
   {
     "id": "trakt-foreign-directory-of-world-cinema-germany-directory-of-world-cinema-germany",
     "title": "German Cinema",
     "url": "sp1ti/lists/directory-of-world-cinema-germany",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c36965bb85f1ffd2eca11c20.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6f78be07f087751997bd2024.json"
-  },
-  {
-    "id": "trakt-foreign-sexy-foreign-movies-sexy-foreign-movies",
-    "title": "Foreign Thrillers",
-    "url": "amohr/lists/sexy-foreign-movies",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5d8f8d249300155fce283f44.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/246336bd7067425cc80b7873.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/00e6f28938eb765e53c7db36.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/00e6f28938eb765e53c7db36.json"
   },
   {
     "id": "trakt-foreign-kinema-junpos-top-200-japanese-films-of-all-time-2009-edition-kinema-junpo-s-top-200-japan",
     "title": "Japanese Classics",
     "url": "sp1ti/lists/kinema-junpo-s-top-200-japanese-films-of-all-time-2009-edition",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5328ebd5c772cf21423c4088.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8efe1707f1b4b34795929e8f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/bec2cace7c79dd47f70e9ee0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/bec2cace7c79dd47f70e9ee0.json"
   },
   {
     "id": "trakt-foreign-japanese-japanese",
     "title": "Japanese Essentials",
     "url": "kokosay/lists/japanese",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1d3e7b4957cbe2c65d887bf6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/422b274f6bca4b491ff7e78e.json"
-  },
-  {
-    "id": "trakt-foreign-directory-of-world-cinema-american-hollywood-directory-of-world-cinema-american-hollywood",
-    "title": "Hollywood World Cinema",
-    "url": "sp1ti/lists/directory-of-world-cinema-american-hollywood",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/20852f7fbf5d2a1e00741912.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8cb25119a8ae49124a7c7c2f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/00297cf471663024e2ffd276.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/00297cf471663024e2ffd276.json"
   },
   {
     "id": "trakt-foreign-foreign-horror-foreign-horror",
     "title": "Foreign Horror",
     "url": "canadutchy/lists/foreign-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6afb7a20df11523179c8d9c0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b16334c09cc02f13c41a7646.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/423b6a861b926361851bb80a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/423b6a861b926361851bb80a.json"
   },
   {
     "id": "trakt-foreign-foreign-comedy-movie-nudity-watchlist-foreign-comedy-movie-nudity-watchlist",
     "title": "Foreign Comedies",
     "url": "amohr/lists/foreign-comedy-movie-nudity-watchlist",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/87f005bdba6ef5f7da10f683.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8056991542873d06e2da676b.json"
-  },
-  {
-    "id": "trakt-foreign-directory-of-world-cinema-finland-directory-of-world-cinema-finland",
-    "title": "Nordic Cinema",
-    "url": "sp1ti/lists/directory-of-world-cinema-finland",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/cecfc23871a28fd6a2376a8a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ec532eca9ba176dcaba43a48.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6bdbed418740fc2469d4032f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6bdbed418740fc2469d4032f.json"
   },
   {
     "id": "trakt-foreign-japanese-dramas-134-picks-japanese-dramas",
     "title": "Japanese Drama Collection",
     "url": "dandiandi/lists/japanese-dramas",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/96867938da4fcf3bd1a640a0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/84a73d153ead7c5a50b9c781.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6f2d8849323aa1040718033f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6f2d8849323aa1040718033f.json"
   },
   {
     "id": "trakt-foreign-japanese-movies-japanese-movies",
     "title": "Japanese Films",
     "url": "c858/lists/japanese-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c066bb2bbf3008cecd9ec760.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e9d137aa9bcf78602028aa53.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6179894541db9db05681bf35.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6179894541db9db05681bf35.json"
   },
   {
     "id": "trakt-foreign-foreign-foreign",
     "title": "International Films",
     "url": "jtucci/lists/foreign",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/31ce7348c7d87cb02ed44851.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ed178208fecbc36e3fa4ec9f.json"
-  },
-  {
-    "id": "trakt-foreign-german-cinema-classics-directory-of-world-cinema-germany",
-    "title": "German Cinema Classics",
-    "url": "hulkhorgen/lists/directory-of-world-cinema-germany",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/40a100455ecbe24ca250922c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2dbd1eeb5ecbfdee34ed1b9a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/dae41f806b224d85adff4621.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/dae41f806b224d85adff4621.json"
   },
   {
     "id": "trakt-foreign-berlin-international-film-festival-golden-bear-winners-berlin-international-film-festival-",
     "title": "Golden Bear Winners",
     "url": "zorge88/lists/berlin-international-film-festival-golden-bear-winners",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/238000adf002809c95dd84d1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0d62fa2f4b3ec80520f8a809.json"
-  },
-  {
-    "id": "trakt-foreign-independent-cinema-directory-of-world-cinema-american-independent",
-    "title": "Independent Cinema",
-    "url": "hulkhorgen/lists/directory-of-world-cinema-american-independent",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/53086dee8e26b8631c40e79c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/17c9e1f5710afb08efcfaebf.json"
-  },
-  {
-    "id": "trakt-foreign-classic-hollywood-directory-of-world-cinema-american-hollywood",
-    "title": "Classic Hollywood",
-    "url": "hulkhorgen/lists/directory-of-world-cinema-american-hollywood",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/507b987de0d3ffe509e16c46.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2975866162af52b7fa7fcfd8.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/431384fc7f76dceaef694b4b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/431384fc7f76dceaef694b4b.json"
   },
   {
     "id": "trakt-foreign-european-series-european-series",
     "title": "European Series",
     "url": "dandiandi/lists/european-series",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/95bd79f9b4ce9d506dd43581.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0f4fc53335518b597b1f8a64.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a50f95112ac6710daaf8ec9b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a50f95112ac6710daaf8ec9b.json"
   },
   {
     "id": "trakt-foreign-french-french",
     "title": "French Cinema",
     "url": "g0g0/lists/french",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3e73dff96592cae1cd822fec.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ffcff006d6eede31bf2a8719.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fb663ad17d224347ff371f7b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fb663ad17d224347ff371f7b.json"
   },
   {
     "id": "trakt-foreign-crime-in-french-crime-in-french",
     "title": "French Crime Films",
     "url": "marcelocastanheira/lists/crime-in-french",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0f834986628f233811144b78.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d41a3c9a3088d6e2780570e4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8e0234e64fa043230ec41cb0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8e0234e64fa043230ec41cb0.json"
   },
   {
     "id": "trakt-foreign-japanese-cinema-japanese-movies",
     "title": "Japanese Cinema",
     "url": "yoru14/lists/japanese-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/11953d6b0155dc597161444a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d210ede00965f884b4716706.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fa5ce7d32da554c15f31cd53.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fa5ce7d32da554c15f31cd53.json"
   },
   {
     "id": "trakt-foreign-european-film-award-european-film-award",
     "title": "European Film Awards",
     "url": "zorge88/lists/european-film-award",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bb80b33c136fc07bf7588d33.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/79e3cd4c99e1f6b8bbc5afd4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1450ffc9de3cade03449134b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1450ffc9de3cade03449134b.json"
   },
   {
     "id": "trakt-foreign-japanese-movies---the-criterion-channel-japanese-movies-the-criterion-channel",
     "title": "Criterion Japanese Films",
     "url": "amazing-journey/lists/japanese-movies-the-criterion-channel",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/12c0f3e96fbfd20ca5453682.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ed54975458fb059ff8a20dbc.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/60e7f149130d250453d5d360.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/60e7f149130d250453d5d360.json"
   },
   {
     "id": "trakt-foreign-toronto-international-film-festival-peoples-choice-award---tiff-toronto-international-film",
     "title": "Your Next Watch",
     "url": "philrivers/lists/toronto-international-film-festival-people-s-choice-award-tiff",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/630c6f3955b268d4a54e2d05.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d516bf54b62a1f2ceee44eb2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/705902f0f43725e2e44e3628.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/705902f0f43725e2e44e3628.json"
   }
 ]

@@ -1,450 +1,309 @@
 [
   {
-    "id": "trakt-animation-walt-disney-animated-feature-films-walt-disney-animated-feature-films",
-    "title": "Today's Top Picks for You",
-    "url": "movistapp/lists/walt-disney-animated-feature-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0b80074316047e0dab5df84d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/297c04afc7fb094ba39a3e63.json"
-  },
-  {
     "id": "trakt-animation-disney-disney",
     "title": "Disney Animated",
     "url": "hammers-lists/lists/disney",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/834c0c01a82710ae4d1d5000.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6c1641024fea110d4495a9f3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/de91ee6107b9a1275da3d2ae.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/de91ee6107b9a1275da3d2ae.json"
   },
   {
     "id": "trakt-animation-pixar-feature-films-pixar-feature-films",
     "title": "Pixar Movies",
     "url": "draackje/lists/pixar-feature-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0dfe8c3713b9357e6cb6f7fd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1e427c9fc3407edd9abb5798.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3dcad0a4c276da881321f328.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3dcad0a4c276da881321f328.json"
   },
   {
     "id": "trakt-animation-animation-animation",
     "title": "Beyond Imagination",
     "url": "giladg/lists/animation",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9d7a613e2e645025715646a5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7a1ad2382bca26d18b612f23.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7a1ad2382bca26d18b612f23.json"
   },
   {
     "id": "trakt-animation-dreamworks-feature-films-dreamworks-feature-films",
     "title": "DreamWorks Films",
     "url": "draackje/lists/dreamworks-feature-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/908e015d7491b1b9687867b7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cc0c4551ab084aaaaba5006e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8a219beb8206eb2a22dbb721.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8a219beb8206eb2a22dbb721.json"
   },
   {
     "id": "trakt-animation-animation-199-picks-animation",
     "title": "Family Animation",
     "url": "movistapp/lists/animation",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/91c86d1183275c0581e89645.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8a85ee25bee8f13ba18b04b3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d7eb206c50b3d1d600a91586.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d7eb206c50b3d1d600a91586.json"
   },
   {
     "id": "trakt-animation-disney-original-content-disney-original-content",
     "title": "Disney+ Originals",
     "url": "mri8879/lists/disney-original-content",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4599d2c56c9368d939c2fe2a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a5ed6f77f3ca37db8a424adc.json"
-  },
-  {
-    "id": "trakt-animation-pixar-animation-studios-pixar-animation-studios",
-    "title": "Pixar Collection",
-    "url": "movistapp/lists/pixar-animation-studios",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/035ad0c532b4c8ff1944031c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/343f0d70b51f9f608cb286d6.json"
-  },
-  {
-    "id": "trakt-animation-disney-live-action-movies-disney-live-action-movies",
-    "title": "Disney Live-Action",
-    "url": "donxy/lists/disney-live-action-movies",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/47283f0b2f2056bda76f91b0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4db86aa1adb117771ca1d250.json"
-  },
-  {
-    "id": "trakt-animation-the-pixar-theory-the-pixar-theory",
-    "title": "The Pixar Theory",
-    "url": "donxy/lists/the-pixar-theory",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e4f0821bec7118f0213a4590.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b7ff837b5f8c20229abefef0.json"
-  },
-  {
-    "id": "trakt-animation-dreamworks-animation-dreamworks-animation",
-    "title": "DreamWorks Animation",
-    "url": "movistapp/lists/dreamworks-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/91fedb162c04ac36bcbdf3e4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/88733996543f528f99c02b3e.json"
-  },
-  {
-    "id": "trakt-animation-disney-animated-classics-disney-animated-classics",
-    "title": "Disney Classics",
-    "url": "draackje/lists/disney-animated-classics",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/fe21b92b9197602476cc7413.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8d4118b6a91308339011f479.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b521eef4d5cfbd9f54f12508.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b521eef4d5cfbd9f54f12508.json"
   },
   {
     "id": "trakt-animation-dreamworks-movies-dreamworks-movies",
     "title": "DreamWorks Movies",
     "url": "ricksanchez/lists/dreamworks-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f02149fd071e0a67b3a1d5cc.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/371d6ce2727a2fb5c9996f94.json"
-  },
-  {
-    "id": "trakt-animation-dreamworks-animation-40-picks-dreamworks-animation",
-    "title": "DreamWorks Collection",
-    "url": "donxy/lists/dreamworks-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ba2b6fe31b5da8af7ecc686b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b6a643fd811d481b0a29bab6.json"
-  },
-  {
-    "id": "trakt-animation-sony-pictures-animation-sony-pictures-animation",
-    "title": "Sony Animation",
-    "url": "donxy/lists/sony-pictures-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/eebe07b2e5993e43131eac90.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6c341cae7ba9d79e38c7be7f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2d4abbb9ca849ff6600a28f9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2d4abbb9ca849ff6600a28f9.json"
   },
   {
     "id": "trakt-animation-adult-cartoons-adult-cartoons",
     "title": "Adult Cartoons",
     "url": "ricksanchez/lists/adult-cartoons",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/25e99b92ac7e321b5f10acea.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7214aa86f9dfbbdc807e9155.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/cece2cc6334b35111d9eb93d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/cece2cc6334b35111d9eb93d.json"
   },
   {
     "id": "trakt-animation-90s-cartoon-shows-90s-cartoon-shows",
     "title": "Nineties Cartoons",
     "url": "hammers-lists/lists/90s-cartoon-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ec70639ccb58bb6ce0fa561f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ae2def619b10643995cbb8d0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/db053359292e354419d4c1cc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/db053359292e354419d4c1cc.json"
   },
   {
     "id": "trakt-animation-disney-pixar-movies-disney-pixar-movies",
     "title": "Disney & Pixar",
     "url": "ricksanchez/lists/disney-pixar-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3565da63f90652006b7a780a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f99f8e48b3366f5470080ad5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/11ef96d7c04bd63dbf7a4fe4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/11ef96d7c04bd63dbf7a4fe4.json"
   },
   {
     "id": "trakt-animation-dc-animated-movie-universe-dc-animated-movie-universe",
     "title": "DC Animated Movies",
     "url": "donxy/lists/dc-animated-movie-universe",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2c472d097e0e6ba554fe5425.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8d170e8fd3b64c1d163a33ef.json"
-  },
-  {
-    "id": "trakt-animation-walt-disney-animation-studios-films-walt-disney-animation-studios-films",
-    "title": "Disney Animation Studios",
-    "url": "donxy/lists/walt-disney-animation-studios-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b33d0b1fc58bb60911081fb0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e7c3aa716ad2840c0e281adb.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c960a00b0f60f66e99412981.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c960a00b0f60f66e99412981.json"
   },
   {
     "id": "trakt-animation-disneytoon-studios-animation-films-disneytoon-studios-animation-films",
     "title": "DisneyToon Films",
     "url": "donxy/lists/disneytoon-studios-animation-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c6f129d607d3fd00641c8704.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/34fcaafab94aceee403f1e53.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/43c751eb1a0dee959109c582.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/43c751eb1a0dee959109c582.json"
   },
   {
     "id": "trakt-animation-80s-cartoon-shows-80s-cartoon-shows",
     "title": "Eighties Cartoons",
     "url": "hammers-lists/lists/80s-cartoon-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/00f315e07642efda0f8944c2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fc94243196279dccf7007e56.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d1cca91106b4ab935a5f9e5b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d1cca91106b4ab935a5f9e5b.json"
   },
   {
     "id": "trakt-animation-imdb-popular-family-animation-imdb-popular-family-animation",
     "title": "Family Animation Favorites",
     "url": "lish408/lists/imdb-popular-family-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/73cfcef9776765effc3a8f0f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9529d0a362fab4ed752a8ea4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/387c457c3f9e8608bb7c8b6b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/387c457c3f9e8608bb7c8b6b.json"
   },
   {
     "id": "trakt-animation-cartoons-2174-picks-cartoons",
     "title": "Cartoon Collection",
     "url": "moses456/lists/cartoons",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/52775cd856ea46eb63852bd7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cec50c3e7f94c03098806bf0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ca819803db9a686a29e06b7c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ca819803db9a686a29e06b7c.json"
   },
   {
     "id": "trakt-animation-disney-live-action-movies-disney-live-action-movies",
     "title": "Disney Live-Action Films",
     "url": "ricksanchez/lists/disney-live-action-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/31e16a1c512dd5f2b38ab9d2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8541256509dc95a837c4ec04.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f0b1cd606a71a84a2f854d25.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f0b1cd606a71a84a2f854d25.json"
   },
   {
     "id": "trakt-animation-dc-animation-dc-animation",
     "title": "DC Animation",
     "url": "sergeyhist/lists/dc-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7975afe9af69a703e2bbcbe5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ad7eb9c3ef936dfa3fac7a61.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5df2bc56e1d18a766b281574.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5df2bc56e1d18a766b281574.json"
   },
   {
     "id": "trakt-animation-adult-cartoons-186-picks-adult-cartoons",
     "title": "Adult Animation Picks",
     "url": "a925sw/lists/adult-cartoons",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9f96ecb67e11d6aced545f2d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/29d9c9520b23da11612cbf6f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/627db29d8ddc7033f493e087.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/627db29d8ddc7033f493e087.json"
   },
   {
     "id": "trakt-animation-disney-films-disney-films",
     "title": "Disney Films",
     "url": "lish408/lists/disney-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9f0ebee1b693d0515f796e5f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/94fdea74dd63925d51549401.json"
-  },
-  {
-    "id": "trakt-animation-pixar-movies-pixar-movies",
-    "title": "Pixar Essentials",
-    "url": "linaspurinis/lists/pixar-movies",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/503fb89036c358f2b5bc61f4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/db244f8c545c3bde9a774a40.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8ac1b8a4a4981645b517ba58.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8ac1b8a4a4981645b517ba58.json"
   },
   {
     "id": "trakt-animation-animations-16-animations-16",
     "title": "Mature Animation",
     "url": "xtarter/lists/animations-16",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ecd58fb16ce537f1862e31e4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5c0289605613888772be9941.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/85fd3bc424503c263c3a10ad.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/85fd3bc424503c263c3a10ad.json"
   },
   {
     "id": "trakt-animation-disney-animated-movies-disney-animated-movies",
     "title": "Disney Animated Films",
     "url": "yoru14/lists/disney-animated-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d2266dd789dfa71de8f0a39c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5a32cf105ce77d24cfceb22d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8d20a5271a8ee89d60c65f0a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8d20a5271a8ee89d60c65f0a.json"
   },
   {
     "id": "trakt-animation-dreamworks-animation---short-films-dreamworks-animation-short-films",
     "title": "DreamWorks Shorts",
     "url": "donxy/lists/dreamworks-animation-short-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/97ab879347d787ffdf0db61b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/22bdd0c5e7100b9b553e9388.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b82a33b9a367ac0648ccdf50.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b82a33b9a367ac0648ccdf50.json"
   },
   {
     "id": "trakt-animation-dc-animated-dc-animated",
     "title": "DC Animated Films",
     "url": "yoru14/lists/dc-animated",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a2d345c3cc3f629fe7ceb5c0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/28dfda17d581560872346ed9.json"
-  },
-  {
-    "id": "trakt-animation-dc-animated-movie-universe-dcamu-dc-animated-movie-universe-dcamu",
-    "title": "DC Animated Universe",
-    "url": "mri8879/lists/dc-animated-movie-universe-dcamu",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d76ce1a844ed8d09698b29c4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f96afae2fa8e8ff1443ca9f3.json"
-  },
-  {
-    "id": "trakt-animation-pixar-animation-studios-feature-films-pixar-animation-studios-feature-films",
-    "title": "Pixar Feature Films",
-    "url": "pullsa/lists/pixar-animation-studios-feature-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/695deb0a1a68376b669090d0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4f49487e2799f74537807c14.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/920e06d5aa6d24d2498f4df9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/920e06d5aa6d24d2498f4df9.json"
   },
   {
     "id": "trakt-animation-disney-originals-disney-originals",
     "title": "Disney+ Original Series",
     "url": "crossoverenserie/lists/disney-originals",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1fc2f465d45b6e47dc8021a8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/26cfdcc75630f38ccea465a4.json"
-  },
-  {
-    "id": "trakt-animation-sony-pictures-animation---short-films-sony-pictures-animation-short-films",
-    "title": "Sony Animation Shorts",
-    "url": "donxy/lists/sony-pictures-animation-short-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bb1725543b0e0d2a6bb74b43.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a317c9920c5d547955214975.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a7eabcb149823c1648281259.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a7eabcb149823c1648281259.json"
   },
   {
     "id": "trakt-animation-classics---walt-disney-animation-studios-feature-films-collection-classics-walt-disney-ani",
     "title": "Disney Classics Collection",
     "url": "pullsa/lists/classics-walt-disney-animation-studios-feature-films-collection",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/db162aaa68c1b59d30a1f4d6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ca98bfc6ee5d41b92a137a58.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0ea54c9e1d642b25723dfb38.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0ea54c9e1d642b25723dfb38.json"
   },
   {
     "id": "trakt-animation-childhood-cartoons-childhood-cartoons",
     "title": "Childhood Cartoons",
     "url": "canadutchy/lists/childhood-cartoons",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/29860d2c55b53e52f338b882.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7003b66b6a52b0a233b01ae4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/cde5748b09edd525a657f857.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/cde5748b09edd525a657f857.json"
   },
   {
     "id": "trakt-animation-filmography-dc-animated-movies-filmography-dc-animated-movies",
     "title": "DC Animated Filmography",
     "url": "grendelcrusher/lists/filmography-dc-animated-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/cd6471dd309a58e24fac420a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d19e8c663308ef66a22beafe.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d19e8c663308ef66a22beafe.json"
   },
   {
     "id": "trakt-animation-childhood-cartoons-76-picks-childhood-cartoons",
     "title": "Nostalgic Cartoons",
     "url": "acoucalancha/lists/childhood-cartoons",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4d6f5291544a429b5ef2b141.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cb28bc331d308cdca6fff629.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e22b4c0967a905ac261faa8c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e22b4c0967a905ac261faa8c.json"
   }
 ]

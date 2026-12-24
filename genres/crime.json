@@ -4,175 +4,175 @@
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/crime",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4df74e3364b9f68330ea781d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d327617377492b23ddb3234a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b0347278f010f3f3e09c9913.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b0347278f010f3f3e09c9913.json"
   },
   {
     "id": "trakt-crime-top-100-gangster-movies-top-100-gangster-movies",
     "title": "Gangster Films",
     "url": "majeed_pk/lists/top-100-gangster-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9eb9b9bcb2c23e37036e653f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/02858e6811bd5507d5e435cf.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3e1356e0274c37b5e6d73efb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3e1356e0274c37b5e6d73efb.json"
   },
   {
     "id": "trakt-crime-crime-142-picks-crime",
     "title": "Handpicked Crime",
     "url": "jtucci/lists/crime",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/444f777270a99571afa6d794.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/87989ccf59f5b8cc0346191f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c5ac7885c9f20a5da588335f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c5ac7885c9f20a5da588335f.json"
   },
   {
     "id": "trakt-crime-crime-series-crime-series",
     "title": "Crime TV Shows",
     "url": "marcelocastanheira/lists/crime-series",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3f8991f4911d06a53270504f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f38fbefad509aa0ce7d7b7c8.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d2ee0daa0e3801c302c3d611.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d2ee0daa0e3801c302c3d611.json"
   },
   {
     "id": "trakt-crime-con-artistheist-con-artist-heist",
     "title": "Heist Films",
     "url": "29zombies/lists/con-artist-heist",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/284fdb902ede479a1a7042fa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b0a7d06cffd3b9f8e469b2d2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c526ae98351159a57f042c62.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c526ae98351159a57f042c62.json"
   },
   {
     "id": "trakt-crime-xtv-crime-xtv-crime",
     "title": "Crime TV Series",
     "url": "blom-00/lists/xtv-crime",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9a4135285ea529caee6eb0e4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3e525495fd0bb8f7bc2189be.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a8f5bf952c234c1e8e0c65a4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a8f5bf952c234c1e8e0c65a4.json"
   },
   {
     "id": "trakt-crime-genre-crime-1600-titles-1970-2013-genre-crime-1600-titles-1970-2013",
     "title": "Classic Crime Films",
     "url": "xilfneps/lists/genre-crime-1600-titles-1970-2013",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7093efd4bf7caeedd6209bbc.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cffd885701f590355f216c32.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6c15c93e0c648a9110311cc1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6c15c93e0c648a9110311cc1.json"
   },
   {
     "id": "trakt-crime-top-crime-dramas-top-crime-dramas",
     "title": "Crime Dramas",
     "url": "kayaaron13/lists/top-crime-dramas",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b24542671ced978ff524c1f9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fdd56ad2f9381e7d3df788fb.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/422cf7e00a991c9b8bf9578c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/422cf7e00a991c9b8bf9578c.json"
   },
   {
     "id": "trakt-crime-poliziotteschi-italian-crimes-poliziotteschi-italian-crimes",
     "title": "Italian Crime Cinema",
     "url": "marcelocastanheira/lists/poliziotteschi-italian-crimes",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/632ae24c0fb8d0a1acbe23c8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a473ea3924ac571456c34203.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2282dd28b65fc84ce11d4b6b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2282dd28b65fc84ce11d4b6b.json"
   },
   {
     "id": "trakt-crime-crime-1970s-crime-1970s",
     "title": "1970s Crime",
     "url": "blom-00/lists/crime-1970s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e5c093de733ecf6acfc443bc.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2ad816389057c09332e95119.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c34c08e033270de4bdb0344e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c34c08e033270de4bdb0344e.json"
   },
   {
     "id": "trakt-crime-crime-1990s-crime-1990s",
     "title": "1990s Crime",
     "url": "blom-00/lists/crime-1990s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b1cd56b163625b6d1c1d174b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/369b30909d7df8899d6ef55c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/76b906e20df70c1610af8dca.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/76b906e20df70c1610af8dca.json"
   },
   {
     "id": "trakt-crime-crime-2000s-crime-2000s",
     "title": "2000s Crime",
     "url": "blom-00/lists/crime-2000s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/babbf02d18291e60e68c1af5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3bc1e75868fbfe4be92d8429.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a9f54f58eb04028d53eeef32.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a9f54f58eb04028d53eeef32.json"
   },
   {
     "id": "trakt-crime-crime-1980s-crime-1980s",
     "title": "1980s Crime",
     "url": "blom-00/lists/crime-1980s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9563838d053248e716a9f511.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/56a3174037ed5bd672e879aa.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a12b7e901d967c12b0d4ab0f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a12b7e901d967c12b0d4ab0f.json"
   },
   {
     "id": "trakt-crime-crime-2010s-crime-2010s",
     "title": "2010s Crime",
     "url": "blom-00/lists/crime-2010s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5a20c2d02cf1d42c80983dbe.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2e75546e37ad4a7c4a5c9496.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/76fca9c9c23b0525fc23ccb7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/76fca9c9c23b0525fc23ccb7.json"
   },
   {
     "id": "trakt-crime-brazilian-crime-brazilian-crime",
     "title": "Brazilian Crime Films",
     "url": "marcelocastanheira/lists/brazilian-crime",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1b626847d22d618b1b158788.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e6955e9b5ad46f387196896f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/aadf8ad11fbee03628f09417.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/aadf8ad11fbee03628f09417.json"
   },
   {
     "id": "trakt-crime-crime-619-picks-crime",
     "title": "Your Next Watch",
     "url": "usiris/lists/crime",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ff74f51c495fb443046788f5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fb0d1f2a8e738a76ca32c058.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2e3eab8a444a6370e6d2f3b9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2e3eab8a444a6370e6d2f3b9.json"
   }
 ]

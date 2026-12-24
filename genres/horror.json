@@ -4,525 +4,525 @@
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5ddb4bae99f207ec249d6af4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4d5d02564af54b6e448144e3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8ba12ec1c3a62396331e28f7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8ba12ec1c3a62396331e28f7.json"
   },
   {
     "id": "trakt-horror-horror-movies-horror-movies",
     "title": "Horror Movies",
     "url": "pauls67/lists/horror-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c44befd2073578adf1c885bf.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/896f51bc3cecfef64837e6a7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/779de36d70d6e5c07fcf3dd6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/779de36d70d6e5c07fcf3dd6.json"
   },
   {
     "id": "trakt-horror-horror-921-picks-horror",
     "title": "Horror Essentials",
     "url": "hammers-lists/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3c18b169e7aa33cf2fe5de27.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e03cbd62d40e7bfed95c82b2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b703c7ae4194230451cdee1a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b703c7ae4194230451cdee1a.json"
   },
   {
     "id": "trakt-horror-popular-horror-popular-horror",
     "title": "Trending Horror",
     "url": "lish408/lists/popular-horror",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ccae016339e7a79ea16052f6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7931e57aab7c6477e17255c9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1654fe788e51acce5fd7bf24.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1654fe788e51acce5fd7bf24.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-all-time-rotten-tomatoes-best-horror-movies-of-all-t",
     "title": "Greatest Horror Films",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/af6d863ec07ff67e67b9efa9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5c26e892383602178e6896d0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8c3508c9fbd5597f2b06406e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8c3508c9fbd5597f2b06406e.json"
   },
   {
     "id": "trakt-horror-horror-1274158-horror-1274158",
     "title": "Scary Movies",
     "url": "donxy/lists/horror-1274158",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9ed824ae2ea0bf965ce74f5d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/953e92ce46093c0463e69e03.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/24089c4af8ffc136fa123693.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/24089c4af8ffc136fa123693.json"
   },
   {
     "id": "trakt-horror-horror-424-picks-horror",
     "title": "Handpicked Horror",
     "url": "g0g0/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/aaf432cb9dabe1ec6d2b6eb3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/62ea31f1582c20142c153ad4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/943106db93d2ba3fd7a8f1ab.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/943106db93d2ba3fd7a8f1ab.json"
   },
   {
     "id": "trakt-horror-80s-horror-80s-horror",
-    "title": "1980s Horror",
+    "title": "1980s Horror Picks",
     "url": "canadutchy/lists/80s-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1b33f2e3d8798819e2fd46d6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/16bce64ba93c87c31273c16c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1a0ce264ee6024baa9812284.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1a0ce264ee6024baa9812284.json"
   },
   {
     "id": "trakt-horror-zombies-zombies",
     "title": "Zombie Films",
     "url": "29zombies/lists/zombies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f55f4430a8ba51a3c0df727e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/898483575a42fb3fcfe63b6b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/351d22f72daf2e26f903106b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/351d22f72daf2e26f903106b.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-tv-shows-of-all-time-rotten-tomatoes-best-horror-tv-shows-of-a",
     "title": "Horror TV Shows",
     "url": "lish408/lists/rotten-tomatoes-best-horror-tv-shows-of-all-time",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7f26c717cfba0038607e64fa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f9b6c968994d45b83aa1861b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ce12af0bd83ba776c7b49deb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ce12af0bd83ba776c7b49deb.json"
   },
   {
     "id": "trakt-horror-dreadits-top-100-horror-films-2018-edition---rhorror-dreadit-s-top-100-horror-films-2018-e",
     "title": "Essential Horror Films",
     "url": "philrivers/lists/dreadit-s-top-100-horror-films-2018-edition-r-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8e1f15cccf48a1421137a26a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/50c59758c848d9a300eca199.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/19251cefbd960b0ea6d57865.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/19251cefbd960b0ea6d57865.json"
   },
   {
     "id": "trakt-horror-horror-movie-boxsets-horror-movie-boxsets",
     "title": "Horror Collections",
     "url": "del74/lists/horror-movie-boxsets",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1eb198d071f994485f83a892.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3ae22eeb1dc72f39813db538.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/bbff6a9dd5c6c354658e7746.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/bbff6a9dd5c6c354658e7746.json"
   },
   {
     "id": "trakt-horror-horror-1337-picks-horror",
     "title": "Horror Favorites",
     "url": "acoucalancha/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/fdfdaa59a94e98f1f08ecad2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/598b34afc3a587a9cd821c32.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/51d1221ca04883b1684f9e2d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/51d1221ca04883b1684f9e2d.json"
   },
   {
     "id": "trakt-horror-scary-movies-scary-movies",
     "title": "Spine-Chilling Horror",
     "url": "shambler74/lists/scary-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7d781a0d1506d028084c40ca.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/980b7ad4ef6564c344fb9902.json"
-  },
-  {
-    "id": "trakt-horror-troma-horror-troma-horror",
-    "title": "Cult Horror",
-    "url": "canadutchy/lists/troma-horror",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/01a4bffdef96d52734ef8cc4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/16d1f9b95bcc29543507f8b6.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/aa96401e67cb8684d0259dae.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/aa96401e67cb8684d0259dae.json"
   },
   {
     "id": "trakt-horror-horror-458-picks-horror",
     "title": "Classic Horror",
     "url": "by-ahj/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3b3ada6afe40e7490f319069.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/16da02c00910c46ec6c86193.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e1b2f746675749c0c8439352.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e1b2f746675749c0c8439352.json"
   },
   {
     "id": "trakt-horror-hammer-film-production-horror-films-hammer-film-production-horror-films",
     "title": "Hammer Horror Classics",
     "url": "hammers-lists/lists/hammer-film-production-horror-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5073573d8843ef6e1b2b93f5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5da549310661ff24d3381aaa.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f10c742bd4fb6aaed65e263a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f10c742bd4fb6aaed65e263a.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-2025-rotten-tomatoes-best-horror-movies-of-2025",
     "title": "Best Horror of 2025",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-2025",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b2dc43c2e9b1187c05d3de7f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fadd6b752301dcf91a6b7978.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/23353758cfeb28bdd7b736b0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/23353758cfeb28bdd7b736b0.json"
   },
   {
     "id": "trakt-horror-psychological-horror-psychological-horror",
     "title": "Psychological Horror",
     "url": "ravynloony/lists/psychological-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/280992f7809ac8a8357f9c87.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b649f7236c6f548a389c767f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9379be9891f6e17df29195f1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9379be9891f6e17df29195f1.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-2022-rotten-tomatoes-best-horror-movies-of-2022",
     "title": "Best Horror of 2022",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-2022",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e90413257964342a33e54d92.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e3fb4d5774136a9d04fa812f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ed0764c95c59f0dc2087535b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ed0764c95c59f0dc2087535b.json"
   },
   {
     "id": "trakt-horror-psychological-horror-films-psychological-horror-films",
     "title": "Mind-Bending Horror",
     "url": "a925sw/lists/psychological-horror-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/edde38170a310b46a69a55be.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3726322013aa49435e735c98.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ecdd763c97de7d8ae55f96e6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ecdd763c97de7d8ae55f96e6.json"
   },
   {
     "id": "trakt-horror-horror-1980s-horror-1980s",
     "title": "1980s Horror",
     "url": "blom-00/lists/horror-1980s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/823933d1a3e8082c4f8e2829.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b50f9447b399edfb6eb8eaee.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0691e130d9ea5523e735bd42.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0691e130d9ea5523e735bd42.json"
   },
   {
     "id": "trakt-horror-horror-2000s-horror-2000s",
     "title": "2000s Horror",
     "url": "blom-00/lists/horror-2000s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/283042ad872e7a3fe8cbd01e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/60c9de548216c0bded9ca248.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/267ed9c76915428fb9cc6e8a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/267ed9c76915428fb9cc6e8a.json"
   },
   {
     "id": "trakt-horror-comedy-horror-comedy-horror",
     "title": "Horror Comedies",
     "url": "ravynloony/lists/comedy-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9e9c86b5a98b7a8efa5f99ac.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0181fc1b2cc6519e18b6e4d5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/bd59a9f4e0a925df46b99e97.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/bd59a9f4e0a925df46b99e97.json"
   },
   {
     "id": "trakt-horror-horror-2010s-horror-2010s",
-    "title": "Modern Horror",
+    "title": "2010s Horror",
     "url": "blom-00/lists/horror-2010s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/61ec99b2edad9aed5c3429c1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2eef467cb97e12a6ef2528ff.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ebe95b5da5e5f9e88eb8f6ae.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ebe95b5da5e5f9e88eb8f6ae.json"
   },
   {
     "id": "trakt-horror-films-featured-on-eli-roths-history-of-horror-films-featured-on-eli-roth-s-history-of-horr",
     "title": "History of Horror",
     "url": "lish408/lists/films-featured-on-eli-roth-s-history-of-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/efe54b915a891dab4dac9d79.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/69d0c8ebbe4b9198c72549c7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/538c06882d87bc9e0e38d666.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/538c06882d87bc9e0e38d666.json"
   },
   {
     "id": "trakt-horror-slashers-slashers",
     "title": "Slasher Films",
     "url": "ravynloony/lists/slashers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5144fd2d2b232df2fdcb504c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/493d162882eb1afd0419baf9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4332e1a6f382d830723d7332.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4332e1a6f382d830723d7332.json"
   },
   {
     "id": "trakt-horror-survival-horror-survival-horror",
     "title": "Survival Horror",
     "url": "ravynloony/lists/survival-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2b7e051ef4ec3af962c89b9e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4f6933fc16bccb60178fd64c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9dd4b6cc74732a9cb3f0312b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9dd4b6cc74732a9cb3f0312b.json"
   },
   {
     "id": "trakt-horror-horror-1970s-horror-1970s",
     "title": "1970s Horror",
     "url": "blom-00/lists/horror-1970s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c36cc15d8f37ece385898204.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/94ed93b16ca52542b74dc9f9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/847f8089042ca1f73e62d3c9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/847f8089042ca1f73e62d3c9.json"
   },
   {
     "id": "trakt-horror-the-almost-complete-list-of-80s-slashers-the-almost-complete-list-of-80s-slashers",
     "title": "1980s Slashers",
     "url": "twentywashere/lists/the-almost-complete-list-of-80s-slashers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9609ddedf159b5dac789666c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9c1d8d5c5420dd3f6814da2c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/542dd4f393ec044d8814179a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/542dd4f393ec044d8814179a.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-2021-rotten-tomatoes-best-horror-movies-of-2021",
     "title": "Best Horror of 2021",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-2021",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0d91f48197da3e25642136fe.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3b776dd61bd2018c3a7f015f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/232f966ebf3e7e34d09ed9c2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/232f966ebf3e7e34d09ed9c2.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-2024-rotten-tomatoes-best-horror-movies-of-2024",
     "title": "Best Horror of 2024",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-2024",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7bb041672152f1562cf02f6a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a885014679807c93479eec89.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ad20aa86b183878a5a531ebb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ad20aa86b183878a5a531ebb.json"
   },
   {
     "id": "trakt-horror-b-horror-b-horror",
     "title": "B-Movie Horror",
     "url": "ravynloony/lists/b-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/75c7d593a1369422f81b541a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a936584eed6017a979b474a4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/eabb3da5210944b424158858.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/eabb3da5210944b424158858.json"
   },
   {
     "id": "trakt-horror-thriller-horror-thriller-horror",
     "title": "Horror Thrillers",
     "url": "ravynloony/lists/thriller-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/231c45244a3ef21407cdfada.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f56cdfc66c80048e4259dc8f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/31bda47ef0c2304eba56f234.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/31bda47ef0c2304eba56f234.json"
   },
   {
     "id": "trakt-horror-rotten-tomatoes-best-horror-movies-of-2023-rotten-tomatoes-best-horror-movies-of-2023",
     "title": "Best Horror of 2023",
     "url": "lish408/lists/rotten-tomatoes-best-horror-movies-of-2023",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8a3bf8c6776c85d2891c0def.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/630946168ff207923f54a279.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a7a489c4f992c3ec929ed2bc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a7a489c4f992c3ec929ed2bc.json"
   },
   {
     "id": "trakt-horror-vampire-horror-vampire-horror",
     "title": "Vampire Films",
     "url": "ravynloony/lists/vampire-horror",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1383e75eab31361ef4d60dc2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/106137c2ca255c2282362b14.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ea6da717847f28edc03d641b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ea6da717847f28edc03d641b.json"
   },
   {
     "id": "trakt-horror-desolation-horror-desolation-horror",
     "title": "Isolation Horror",
     "url": "ravynloony/lists/desolation-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9003636dfebfd9cf86a59165.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c2d7daa72d7a58729edaeddc.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/840d035a5b913ecf6a8def5a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/840d035a5b913ecf6a8def5a.json"
   },
   {
     "id": "trakt-horror-horror-1990s-horror-1990s",
     "title": "1990s Horror",
     "url": "blom-00/lists/horror-1990s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4a41f8a8a2cf19d838f6fe75.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a3808506cbd798d35215149a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ebc987d50ad5e3a411498870.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ebc987d50ad5e3a411498870.json"
   },
   {
     "id": "trakt-horror-av-clubs-24-hours-of-horror-with-a-dozen-of-the-genres-freshest-voices-a-v-club-s-24-hours",
-    "title": "Modern Horror",
+    "title": "Modern Horror (2000–2017)",
     "url": "anneandsean2016/lists/modern-horror-2000-2017",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/642a5922baff679c4f5f77c8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/41e19d63418ec10842cb043d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6907211ac6634c16efb820d1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6907211ac6634c16efb820d1.json"
   },
   {
     "id": "trakt-horror-horror-movies-380-picks-horror-movies",
     "title": "Essential Horror Movies",
     "url": "caspian024/lists/horror-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/da06e6d7f24ec1c9b5d776b3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/283a2d8e6e7ed39c09a852b2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/367def2f612592c30786bf6b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/367def2f612592c30786bf6b.json"
   },
   {
     "id": "trakt-horror-horror-95-picks-horror",
     "title": "Curated Horror",
     "url": "jtucci/lists/horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4c2a6b225d8180476143d021.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/175971a3ac32b13ba63ef6ce.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8358ec8c4001fb627a46fb26.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8358ec8c4001fb627a46fb26.json"
   },
   {
     "id": "trakt-horror-tubi-horror-tubi-horror",
     "title": "Hidden Horror Gems",
     "url": "ravynloony/lists/tubi-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c945f5e354cc7576bc3e3d70.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/371730c707ca2f55eef8e857.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a2fdb856f0fdcaf93b7faa67.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a2fdb856f0fdcaf93b7faa67.json"
   },
   {
     "id": "trakt-horror-horror-collection-horror-collection",
     "title": "Horror Franchises",
     "url": "canadutchy/lists/horror-collection",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6d586ee05dabebd954581c10.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2fdd1e32a02eccef07f1dc0e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/497834a0bbf681e9bbf820d9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/497834a0bbf681e9bbf820d9.json"
   },
   {
     "id": "trakt-horror-supernatural-horror-supernatural-horror",
     "title": "Supernatural Horror",
     "url": "ravynloony/lists/supernatural-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7b9d5d17e0a34de972f781b8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3ee32d2771d2d1d3ef98003c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/baad6c3f06656def09c99d05.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/baad6c3f06656def09c99d05.json"
   },
   {
     "id": "trakt-horror-hammer-horror-hammer-horror",
     "title": "Hammer Horror",
     "url": "yoru14/lists/hammer-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/13287133eaf8b55948d6c59a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/efab769c90f6f67e600d292b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e82aa721ab6caa3d3aed928a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e82aa721ab6caa3d3aed928a.json"
   },
   {
     "id": "trakt-horror-haunted-house-haunted-house",
     "title": "Haunted House Horror",
     "url": "ravynloony/lists/haunted-house",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1b3e0323e27eec6e257aa849.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3800334c1774a6e1cc44bb20.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1dbbefe3eaa69afa504edcd5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1dbbefe3eaa69afa504edcd5.json"
   },
   {
     "id": "trakt-horror-hammer-horror-hammer-thriller-collection-hammer-horror-hammer-thriller-collection",
     "title": "Hammer Film Classics",
     "url": "del74/lists/hammer-horror-hammer-thriller-collection",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/be6e332a5b07a39f04a1e15b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/84252d02cc0db2f96ff85d5c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d261016f282b82ab28bf54a7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d261016f282b82ab28bf54a7.json"
   },
   {
     "id": "trakt-horror-from-blockbuster-to-netflix-slashers-in-the-21st-century-2000-2019-from-blockbuster-to-net",
     "title": "Your Next Watch",
     "url": "twentywashere/lists/from-blockbuster-to-netflix-slashers-in-the-21st-century-2000-2019",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7cffb2e19d7d930dda7025ea.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/708016f1ecc88147a482c923.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1566bb6fca63bacb865d2f62.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1566bb6fca63bacb865d2f62.json"
+  },
+  {
+    "id": "trakt-dramas-drama-horror-drama-horror",
+    "title": "Horror Dramas",
+    "url": "ravynloony/lists/drama-horror",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1970,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/dd1061a783e4ebcdc76f0ae2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/dd1061a783e4ebcdc76f0ae2.json"
   }
 ]

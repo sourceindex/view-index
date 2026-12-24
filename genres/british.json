@@ -3,154 +3,132 @@
     "id": "trakt-british-british-crime-drama-british-crime-drama",
     "title": "Today's Top Picks for You",
     "url": "pauls67/lists/british-crime-drama",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5ffe22b95c4f9c85bb8f4fed.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/861067b2a11383a37c2ccc0b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/cbf24f47ebae2d836f6ee9db.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/cbf24f47ebae2d836f6ee9db.json"
   },
   {
     "id": "trakt-british-bbc-natural-history-unit-filmography-bbc-natural-history-unit-filmography",
     "title": "BBC Nature Documentaries",
     "url": "lish408/lists/bbc-natural-history-unit-filmography",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/da2d33cad1389999adb9d904.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3d752d129dbeb57f7235d6ba.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3621d5270b8f46ac4c7536b2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3621d5270b8f46ac4c7536b2.json"
   },
   {
     "id": "trakt-british-bbc-natural-history-landmarks-bbc-natural-history-landmarks",
     "title": "BBC Natural History Classics",
     "url": "draackje/lists/bbc-natural-history-landmarks",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2c00066f1515b254a1b039f9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/294efee26f3a05582ed8d81f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1d57f698761272baae8c52bc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1d57f698761272baae8c52bc.json"
   },
   {
     "id": "trakt-british-british-comedy-british-comedy",
     "title": "British Comedies",
     "url": "pauls67/lists/british-comedy",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9376813072f0df3a98711a8e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f5e1f65a5ca24c4626b0c013.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b614f5780ad6db5f52687365.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b614f5780ad6db5f52687365.json"
   },
   {
     "id": "trakt-british-british-detective-tv-series-british-detective-tv-series",
     "title": "British Crime Series",
     "url": "maxtrontv/lists/british-crime-drama-tv-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a348c30460ada23909b2ddfd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3c80a76307100b9fb979fd25.json"
-  },
-  {
-    "id": "trakt-british-bbc-cultures-100-greatest-foreign-language-films-bbc-culture-s-100-greatest-foreign-langua",
-    "title": "Best British TV",
-    "url": "majeed_pk/lists/bbc-culture-s-100-greatest-foreign-language-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f8e354d363c5335cc8e0c8b8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/06ef04c5ebeb92000c56e4a3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/526f9e4568aeadc48b5eb1f6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/526f9e4568aeadc48b5eb1f6.json"
   },
   {
     "id": "trakt-british-the-bfi-100---a-selection-of-the-favourite-british-films-of-the-20th-century-the-bfi-100-a",
     "title": "British Films",
     "url": "sp1ti/lists/the-bfi-100-a-selection-of-the-favourite-british-films-of-the-20th-century",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9bcc7ee4fbf9889366b26441.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/73af71c7aab195054151aad7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c219cebb8f123ce5c5f60db7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c219cebb8f123ce5c5f60db7.json"
   },
   {
     "id": "trakt-british-vintage-british-tv-vintage-british-tv",
     "title": "Vintage British TV",
     "url": "majeed_pk/lists/vintage-british-tv",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3814b20018474267a889f683.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/78e189db3b0b3f676bd396d3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6d8bb89c4a30479e51c6e039.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6d8bb89c4a30479e51c6e039.json"
   },
   {
     "id": "trakt-british-world-war-ii-british-films-226-titles-world-war-ii-british-films-226-titles",
     "title": "British War Films",
     "url": "majeed_pk/lists/world-war-ii-british-films-226-titles",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/21abd85ddc29286d470e8292.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1bac21abe057ddf97ba0f28e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8fdb293e57ccd4752a614c9f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8fdb293e57ccd4752a614c9f.json"
   },
   {
     "id": "trakt-british-bbcitvsky-bbc-itv-sky",
     "title": "BBC Productions",
     "url": "moses456/lists/bbc-itv-sky",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9d497cd13228ae17aa22ab5d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a6803fcd060611e5453a3d84.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2be00116c1eabdd19d2e80c9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2be00116c1eabdd19d2e80c9.json"
   },
   {
     "id": "trakt-british-british-irish-horror-british-irish-horror",
     "title": "British & Irish Horror",
     "url": "pauls67/lists/british-irish-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/46263218560259c027f57411.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/01d6da08d562ab13ba2fbbbc.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e9465f1c352ee02c28880450.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e9465f1c352ee02c28880450.json"
   },
   {
     "id": "trakt-british-british-series-british-series",
     "title": "British Mini-Series",
     "url": "zorge88/lists/british-series",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ff04ee2811086a285c731cac.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cf03675854835c88bfbd9748.json"
-  },
-  {
-    "id": "trakt-british-the-bfi-100-a-selection-of-the-favourite-british-films-of-the-20th-century-the-bfi-100-a-s",
-    "title": "British Drama Films",
-    "url": "hulkhorgen/lists/the-bfi-100-a-selection-of-the-favourite-british-films-of-the-20th-century",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e8ebf144758c7b04962edde6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/275d22bedffd0c694aa28ada.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8e39efed40a9580e87ae6af1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8e39efed40a9580e87ae6af1.json"
   },
   {
     "id": "trakt-british-british-cinematography-british-cinematography",
     "title": "Your Next Watch",
     "url": "zorge88/lists/british-cinematography",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1897ffb0428ac2f30aff6248.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/db65a2499d518a0715e5fe72.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/de7f3eee06b61e0649afb996.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/de7f3eee06b61e0649afb996.json"
   }
 ]

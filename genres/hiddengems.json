@@ -3,207 +3,186 @@
     "id": "trakt-hiddengems-hidden-gems-hidden-gems",
     "title": "Today's Top Picks for You",
     "url": "recom273/lists/hidden-gems",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktTv",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e2e535646e18db2630f60da6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5a2c88db897520200ff25aeb.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fb50acbb253e0ec87b63b3f1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fb50acbb253e0ec87b63b3f1.json"
   },
   {
     "id": "trakt-hiddengems-wikipedias-list-of-cult-films-wikipedia-s-list-of-cult-films",
     "title": "Cult Cinema Classics",
     "url": "didzgreen/lists/wikipedia-s-list-of-cult-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1dcb6dc28169107ebbcb5ac8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/19bb51d40798dab3ffc1769b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5f2751205612913f52f49907.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5f2751205612913f52f49907.json"
   },
   {
     "id": "trakt-hiddengems-underground-network-underground-network",
     "title": "Underground Films",
     "url": "justin/lists/underground-network",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1f1099cce16ac5e92cd77e09.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d0e32ddba011c7c38f8570af.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b911bc61630b1f00e5279366.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b911bc61630b1f00e5279366.json"
   },
   {
     "id": "trakt-hiddengems-av-clubs-the-new-cult-canon-a-v-club-s-the-new-cult-canon",
     "title": "The New Cult Canon",
     "url": "sp1ti/lists/a-v-club-s-the-new-cult-canon",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9041be65950732bd4f2d40ed.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/737b59671d68cfab9b19153d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8867f67396eecd78d9aed7f2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8867f67396eecd78d9aed7f2.json"
   },
   {
     "id": "trakt-hiddengems-cult-classics-cult-classics",
     "title": "Cult Classics",
     "url": "kayaaron13/lists/cult-classics",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5d7c414ad8854e7140da5f05.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e63861fb4e95860834986aa9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/caaa9b599d8da7cc8b99238a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/caaa9b599d8da7cc8b99238a.json"
   },
   {
     "id": "trakt-hiddengems-70s-horror-cult-70s-horror-cult",
     "title": "1970s Cult Horror",
     "url": "marcelocastanheira/lists/70s-horror-cult",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
-    "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b43553b389dc7f4db6db4c29.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4bfa3d5f038954da1697539c.json"
+    "minYear": 1970,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/509981ebdad9f9433630b5f5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/509981ebdad9f9433630b5f5.json"
   },
   {
     "id": "trakt-hiddengems-most-underrated-movies-of-the-last-20-years-most-underrated-movies-of-the-last-20-years",
     "title": "Underrated Masterpieces",
     "url": "hulkhorgen/lists/most-underrated-movies-of-the-last-20-years",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c99495188be3254410e2f76c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8333a58b0d68331cf255fbe1.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4f35876da342f3f4b2bacd8d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4f35876da342f3f4b2bacd8d.json"
   },
   {
     "id": "trakt-hiddengems-hidden-gems-52-picks-hidden-gems",
     "title": "Hidden Gem Movies",
     "url": "kayaaron13/lists/hidden-gems",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7e58becbc9f1e92069409e20.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d19ef5119713f31a6fa3300e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c082bff4b64338c9a37362be.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c082bff4b64338c9a37362be.json"
   },
   {
     "id": "trakt-hiddengems-80s-horror-cults-80s-horror-cults",
     "title": "1980s Cult Horror",
     "url": "marcelocastanheira/lists/80s-horror-cults",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d0e2f4f55c9c03efe463b226.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1238a9079e012c3e02476924.json"
-  },
-  {
-    "id": "trakt-hiddengems-best-sci-fi-cult-classics-of-all-time-best-sci-fi-cult-classics-of-all-time",
-    "title": "Cult Sci-Fi",
-    "url": "philrivers/lists/best-sci-fi-cult-classics-of-all-time",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/22bdb5467475c1bd7856c91f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d4c5c1cd17f1cd0eb6f84a7b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6874dead9a6c1a236b217f17.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6874dead9a6c1a236b217f17.json"
   },
   {
     "id": "trakt-hiddengems-90s-horror-cults-90s-horror-cults",
     "title": "1990s Cult Horror",
     "url": "marcelocastanheira/lists/90s-horror-cults",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/69d4d1a0b9112201d609c12d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/646fb95156b89942d064fbab.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3691d2c862f987224daa6804.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3691d2c862f987224daa6804.json"
   },
   {
     "id": "trakt-hiddengems-cult-classics-693-picks-cult-classics",
     "title": "Essential Cult Classics",
     "url": "madmapper/lists/cult-classics",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/49cb51f4493deca774b7b071.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7a46f3d46fff176986149380.json"
-  },
-  {
-    "id": "trakt-hiddengems-a-v-club-s-the-new-cult-canon-a-v-club-s-the-new-cult-canon",
-    "title": "Critically Acclaimed Cult Films",
-    "url": "hulkhorgen/lists/a-v-club-s-the-new-cult-canon",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4b4dc5b2d6ecf1c2df898091.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4fe63bcc049356b8616d9969.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/12ac861782c6f7a41ad84e2a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/12ac861782c6f7a41ad84e2a.json"
   },
   {
     "id": "trakt-hiddengems-2010s-horror-cult-2010s-horror-cult",
     "title": "2010s Cult Horror",
     "url": "marcelocastanheira/lists/2010s-horror-cult",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/181bb5a83fe8d41ad5beba59.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1ce3aa4eef62dc520571e75a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/12e0592a7d57fa750b5b624f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/12e0592a7d57fa750b5b624f.json"
   },
   {
     "id": "trakt-hiddengems-underrated-and-underseen-90s-horror-movies-underrated-and-underseen-90s-horror-movies",
     "title": "The '90s Horror You Missed",
     "url": "moonkodi/lists/90s-horror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/23ae378946f0de05708ccd92.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a558357181b832b47dfb01cf.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2bc3828e538af2abb6453097.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2bc3828e538af2abb6453097.json"
   },
   {
     "id": "trakt-hiddengems-the-best-underrated-black-movies-the-best-underrated-black-movies",
     "title": "Overlooked Black Cinema",
     "url": "moses456/lists/the-best-underrated-black-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8c03aa04a033cfb1894dd259.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e274463585dfaf74a505140d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b23f3b054eb5107df4f1e6da.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b23f3b054eb5107df4f1e6da.json"
   },
   {
     "id": "trakt-hiddengems-2020s-horror-cult-2020s-horror-cult",
     "title": "2020s Cult Horror",
     "url": "marcelocastanheira/lists/2020s-horror-cult",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/23a26654a75e3319ad4c8bb6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/bf3da8e43ab3f76eba947508.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/71b98243bbd4fd4a588dc2a0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/71b98243bbd4fd4a588dc2a0.json"
   },
   {
     "id": "trakt-hiddengems-1900-1970-horror-cults-1900-1970-horror-cults",
     "title": "Vintage Cult Horror",
     "url": "marcelocastanheira/lists/1900-1970-horror-cults",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a90f5d6224b3240d4be3a09d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/46b7c1439d6da4bd1e978ea8.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/89be426aead5f591b42c88e9.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/89be426aead5f591b42c88e9.json"
   },
   {
     "id": "trakt-hiddengems-2000s-horror-cult-2000s-horror-cult",
     "title": "2000s Cult Horror",
     "url": "marcelocastanheira/lists/2000s-horror-cult",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3c0f44d7bd3f897bfc7b893c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2504c17edb90185061402bd7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f952b5b26f85558ef7de98e4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f952b5b26f85558ef7de98e4.json"
   }
 ]

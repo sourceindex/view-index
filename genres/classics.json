@@ -4,395 +4,373 @@
     "title": "Must-Watch Classics",
     "url": "captainnapalm/lists/1001-greatest-movies-of-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c33526de7e86e01f921584c8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/af3bd1e71055a538dbc5622e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0a2a5321e22beccbc2cda342.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0a2a5321e22beccbc2cda342.json"
   },
   {
     "id": "trakt-classics-1001-movies-you-must-see-before-you-die-1001-movies-you-must-see-before-you-die",
     "title": "Essential Film Canon",
     "url": "sp1ti/lists/1001-movies-you-must-see-before-you-die",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d82aead7a3a1edf5916e9bfd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/175eed26259a541fdc7c1649.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/09ea1d6946523b8af8badf36.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/09ea1d6946523b8af8badf36.json"
   },
   {
     "id": "trakt-classics-rolling-stones-100-greatest-tv-shows-of-all-time-rolling-stone-s-100-greatest-tv-shows-of-",
     "title": "Greatest TV Shows",
     "url": "redouaaane/lists/rolling-stone-s-100-greatest-tv-shows-of-all-time",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c68512c1f182f6ef0a44fbb9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/eed47e69555945e8ea038f70.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a8d1fd559efbc8bd344745cf.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a8d1fd559efbc8bd344745cf.json"
   },
   {
     "id": "trakt-classics-100-greatest-sci-fi-movies-100-greatest-sci-fi-movies",
     "title": "Classic Sci-Fi",
     "url": "codermike/lists/100-greatest-sci-fi-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/56168e3d7a5ff835e89a4f74.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b02194e6c07efd8ba998070e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1aff7684f1de5dbc07a597dc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1aff7684f1de5dbc07a597dc.json"
   },
   {
     "id": "trakt-classics-the-complete-criterion-collection-the-complete-criterion-collection",
     "title": "Today's Top Picks for You",
     "url": "twentywashere/lists/the-complete-criterion-collection",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1a9ee5e6f3fd40f92683dc96.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/40548d7412ef891ef93549ac.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/94997f7bd790e60704e0631a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/94997f7bd790e60704e0631a.json"
   },
   {
     "id": "trakt-classics-slant-magazines-100-essential-films-slant-magazine-s-100-essential-films",
     "title": "Essential Cinema",
     "url": "sp1ti/lists/slant-magazine-s-100-essential-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e468feec2e04cf686c06093c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/686405405467ddebdc2aaef3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/93fcb29b8a115165eb662486.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/93fcb29b8a115165eb662486.json"
   },
   {
     "id": "trakt-classics-they-shoot-pictures-dont-they---1000-greatest-films-2013-they-shoot-pictures-don-t-they-1-",
     "title": "Greatest Films Ever",
     "url": "sp1ti/lists/they-shoot-pictures-don-t-they-1-000-greatest-films-2013",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/129403a0644f1fffab647735.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7fabd542cca8b82cc3699e0b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4c019347ac919ac76efd9740.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4c019347ac919ac76efd9740.json"
   },
   {
     "id": "trakt-classics-30-greatest-film-challenge-30-greatest-film-challenge",
     "title": "Film Challenge Picks",
     "url": "mattm382/lists/30-greatest-film-challenge",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a270266d2c1cec8c5fee3c43.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f290d04a7c68f2da5c4e79d9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1dafb90f26e507f743bdd4f2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1dafb90f26e507f743bdd4f2.json"
   },
   {
     "id": "trakt-classics-hollywood-golden-age-classics-hollywood-golden-age-classics",
     "title": "Golden Age of Hollywood",
     "url": "majeed_pk/lists/hollywood-golden-age-classics",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e4fa956b17ee2d411bd9a914.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/153893337d16c1bd4b7aa2de.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/08bcbefd8806f19ce8c0dca4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/08bcbefd8806f19ce8c0dca4.json"
   },
   {
     "id": "trakt-classics-trakt-movie---1001-movies-you-must-see-before-you-die-trakt-movie-1001-movies-you-must-see",
     "title": "Must-See Before You Die",
     "url": "felix66/lists/trakt-movie-1001-movies-you-must-see-before-you-die",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/44628dbed548970df8c8aaaa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c2193c7f1c543187920cb160.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6bd27166077ca1777dc8007a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6bd27166077ca1777dc8007a.json"
   },
   {
     "id": "trakt-classics-drama-movies-_-the-essential-list-drama-movies-_-the-essential-list",
     "title": "Classic Dramas",
     "url": "majeed_pk/lists/drama-movies-_-the-essential-list",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7d77b2049fe61e4b49ec046b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/013954080c97bb439a5601cb.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ef0abc3cffac1055412935a7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ef0abc3cffac1055412935a7.json"
   },
   {
     "id": "trakt-classics-the-new-york-times-book-of-1001-movies-2019-the-new-york-times-book-of-1001-movies-2019",
     "title": "NYT Film Essentials",
     "url": "majeed_pk/lists/the-new-york-times-book-of-1001-movies-2019",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2d95bf8acc434a1c2cbce80c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1c9aa62f0525f0bba3c5c62e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7e4b77c6b591e91545782fcd.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7e4b77c6b591e91545782fcd.json"
   },
   {
     "id": "trakt-classics-they-shoot-pictures-dont-they---1000-greatest-films-2012-they-shoot-pictures-don-t-they-1-",
     "title": "Thousand Greatest Films",
     "url": "sp1ti/lists/they-shoot-pictures-don-t-they-1-000-greatest-films-2012",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/def2cc43c93fac23771b3744.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cc856a141e0f46bfe6f4044a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7360d7744d4ce10eadb4360e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7360d7744d4ce10eadb4360e.json"
   },
   {
     "id": "trakt-classics-1001-must-see-movies-before-you-die-1001-must-see-movies-before-you-die",
     "title": "Film Bucket List",
     "url": "jtucci/lists/1001-must-see-movies-before-you-die",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2e5350f4b7aa960a58af992c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7091b764a44b700ee5b9363d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/be8356df2a735e41f1e1ecd3.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/be8356df2a735e41f1e1ecd3.json"
   },
   {
     "id": "trakt-classics-rotten-tomatoes-150-essential-comedies-rotten-tomatoes-150-essential-comedies",
     "title": "Essential Comedies",
     "url": "lish408/lists/rotten-tomatoes-150-essential-comedies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7cc951806b654e111551350c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/461343f04bb93f54bcb4718e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/03fc92dbe0517a07ad3ce086.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/03fc92dbe0517a07ad3ce086.json"
   },
   {
     "id": "trakt-classics-jonathan-rosenbaums-essential-films-jonathan-rosenbaum-s-essential-films",
     "title": "Critic's Essentials",
     "url": "hulkhorgen/lists/jonathan-rosenbaum-s-essential-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8820c75d8ba85e9f3ed069a6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/13221410b19267f5c7da07e6.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4495d0fe1b12f975ace25251.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4495d0fe1b12f975ace25251.json"
   },
   {
     "id": "trakt-classics-the-greatest-black-tv-shows-sitcoms-of-all-time-the-greatest-black-tv-shows-sitcoms-of-all",
     "title": "Classic TV Sitcoms",
     "url": "moses456/lists/the-greatest-black-tv-shows-sitcoms-of-all-time",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/20961a7405270e9ff015ebd8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/484078fb4878c790f34356a5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6b454a4f5017e6bddaea1f00.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6b454a4f5017e6bddaea1f00.json"
   },
   {
     "id": "trakt-classics-essential-films-essential-films",
     "title": "Essential Films",
     "url": "mri8879/lists/essential-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/31dc3fb49d7f6113fb0e50b4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c9dcf7004d9186011d1d7226.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d2c22570ab13d5d3e03a5912.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d2c22570ab13d5d3e03a5912.json"
   },
   {
     "id": "trakt-classics-sight-and-sound-the-greatest-films-of-all-time-sight-and-sound-the-greatest-films-of-all-t",
     "title": "Sight & Sound Greatest",
     "url": "thefork/lists/sight-and-sound-the-greatest-films-of-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/30fb3660f6e033babf13c3d0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/70573e45e239b04082761276.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9f05f776d009a5a249d0646c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9f05f776d009a5a249d0646c.json"
   },
   {
     "id": "trakt-classics-b-movies-horror-sci-fi-classics-b-movies-horror-sci-fi-classics",
     "title": "B-Movie Classics",
     "url": "marcelocastanheira/lists/b-movies-horror-sci-fi-classics",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/880692e4e702fc9d8746631f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3bf65a86f1cf9c5ce5a02498.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/40b0b0fb27a0bb6daea83099.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/40b0b0fb27a0bb6daea83099.json"
   },
   {
     "id": "trakt-classics-bfis-top-360-classic-feature-films-project-bfi-s-top-360-classic-feature-films-project",
     "title": "BFI Classic Films",
     "url": "majeed_pk/lists/bfi-s-top-360-classic-feature-films-project",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/345d46069a05f33241417798.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6cd296918889b0a275473b96.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7f866ab14a5fd5f27371612f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7f866ab14a5fd5f27371612f.json"
   },
   {
     "id": "trakt-classics-trakt-movie---beyond-the-canon-trakt-movie-beyond-the-canon",
     "title": "Beyond the Canon",
     "url": "felix66/lists/trakt-movie-beyond-the-canon",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8245d4769a391e57ce9e8f84.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d92c5cf1491821eca1fadeb0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3bd188b76d513d2978587abf.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3bd188b76d513d2978587abf.json"
   },
   {
     "id": "trakt-classics-empires-33-greatest-movie-trilogies-empire-s-33-greatest-movie-trilogies",
     "title": "Greatest Trilogies",
     "url": "hulkhorgen/lists/empire-s-33-greatest-movie-trilogies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9cb98889f1042a95fa21f7a7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5122a89f5e78a11dc0b1f16b.json"
-  },
-  {
-    "id": "trakt-classics-slant-magazine-s-100-essential-films-slant-magazine-s-100-essential-films",
-    "title": "Slant Essential Films",
-    "url": "hulkhorgen/lists/slant-magazine-s-100-essential-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8afe69010c92160efff92e67.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9e05004813a37a7486d3b013.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6de2399ff868c260cf17e9e0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6de2399ff868c260cf17e9e0.json"
   },
   {
     "id": "trakt-classics-empires-50-greatest-independent-films-empire-s-50-greatest-independent-films",
     "title": "Independent Classics",
     "url": "hulkhorgen/lists/empire-s-50-greatest-independent-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4df55506dcb8c33a44c85078.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7bcd88bdc5d5acbd1f01c90f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a2901127d3fb85e8e3a80d0c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a2901127d3fb85e8e3a80d0c.json"
   },
   {
     "id": "trakt-classics-the-1000-greatest-films-of-all-time-the-1000-greatest-films-of-all-time",
     "title": "Thousand Film Masterpieces",
     "url": "xilfneps/lists/the-1000-greatest-films-of-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9730069df85877b196f470a6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/519b18a54dbf8740334c4e76.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/096dc5ef68803364be3c6cee.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/096dc5ef68803364be3c6cee.json"
   },
   {
     "id": "trakt-classics-1001-movies-you-must-see-before-you-die-2021-edition-1001-movies-you-must-see-before-you-d",
     "title": "Updated Film Canon",
     "url": "twentywashere/lists/1001-movies-you-must-see-before-you-die-2021-edition",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/89adac5d22a04632645e5c9f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fb275d1cff5e8de06c8857b7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/02d1ffae8334be0ee1e2936c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/02d1ffae8334be0ee1e2936c.json"
   },
   {
     "id": "trakt-classics-love-movies-_-the-essential-list-love-movies-_-the-essential-list",
     "title": "Classic Romance",
     "url": "moses456/lists/love-movies-_-the-essential-list",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/530d59b3be89b12bee1bf9f7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ecca0cb37b65a8e3cb9620ed.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/784954d7aa8bb28bed0320d7.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/784954d7aa8bb28bed0320d7.json"
   },
   {
     "id": "trakt-classics-here-are-the-50-greatest-horror-films-of-the-21st-century---thebrag-here-are-the-50-greate",
     "title": "Modern Horror Classics",
     "url": "philrivers/lists/here-are-the-50-greatest-horror-films-of-the-21st-century-thebrag",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/514c6c74896ec3045b013f99.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9aa75e39a171c7404c4b3526.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8350438fff97d56537f1f5b8.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8350438fff97d56537f1f5b8.json"
   },
   {
     "id": "trakt-classics-classic-sci-fi-50s-classic-sci-fi-50s",
     "title": "Fifties Sci-Fi",
     "url": "codermike/lists/classic-sci-fi-50s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/10ccff5f7147d5d3a2adde92.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f5d55cd2eeaf6c54bd53a29e.json"
-  },
-  {
-    "id": "trakt-classics-rolling-stone-s-100-greatest-tv-shows-of-all-time-rolling-stone-s-100-greatest-tv-shows-of",
-    "title": "Iconic TV Series",
-    "url": "zorge88/lists/rolling-stone-s-100-greatest-tv-shows-of-all-time",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b1100ac29630f64674c953d1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6b105ddd9c85986dcee604a1.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7662f524134cda8a633bc5d0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7662f524134cda8a633bc5d0.json"
   },
   {
     "id": "trakt-classics-criterion-collection-criterion-collection",
     "title": "Criterion Collection",
     "url": "madmapper/lists/criterion-collection",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2b8734523939bb6db4efbe64.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c90109c5336bffd441663c52.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7e95a54252dca12c97f56503.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7e95a54252dca12c97f56503.json"
   },
   {
     "id": "trakt-classics-edgar-wrights-greatest-movies-edgar-wright-s-greatest-movies",
     "title": "Director's Picks",
     "url": "philrivers/lists/edgar-wright-s-greatest-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8601f687d29360f59aba5aa2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1df90c3482fc982810ee6312.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/02b14260e0a7b5b6f4bf684f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/02b14260e0a7b5b6f4bf684f.json"
   },
   {
     "id": "trakt-classics-adventure-classic-adventure-classic",
     "title": "Classic Adventures",
     "url": "blom-00/lists/adventure-classic",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/82a780b651217e21de969538.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d0a3f35f76f867c4041ded29.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/730f1aaffc316196f84aae8a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/730f1aaffc316196f84aae8a.json"
   },
   {
     "id": "trakt-classics-comedy-classic-comedy-classic",
     "title": "Classic Comedies",
     "url": "blom-00/lists/comedy-classic",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/82c63483d54f45eea1389c0a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9ed73f15db089de2ed55e1b3.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3be32eedb90ef5f886552b38.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3be32eedb90ef5f886552b38.json"
   },
   {
     "id": "trakt-classics-1001-movies-you-must-see-before-you-die-all-editi-1001-movies-you-must-see-before-you-die-",
     "title": "Your Next Watch",
     "url": "moses456/lists/1001-movies-you-must-see-before-you-die-all-editi",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1930,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/fc6934a343bb98f6e1fe2889.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5e11aa5198c40a370bbf2d8d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ed8b60c81f45db0266ea2e23.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ed8b60c81f45db0266ea2e23.json"
   }
 ]

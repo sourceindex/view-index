@@ -4,547 +4,428 @@
     "title": "Oscar Best Picture Winners",
     "url": "thefork/lists/academy-awards-best-picture-winners",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/464c79bf5b33b55a8dde18f1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/76b6184bcadf4ceb230d0519.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7448efadd5d2e0b5b5bbe7cb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7448efadd5d2e0b5b5bbe7cb.json"
   },
   {
     "id": "trakt-awardwinners-2026-oscar-winners-2026-oscar-winners",
     "title": "Today's Top Picks for You",
     "url": "maxtrontv/lists/best-picture-oscar-nominees-winners-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ec4a7f7c9d4a6cd5ccbc847d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0838bb21cbc7e7ea4c36d354.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/bcddb5cd04c310af4f46e867.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/bcddb5cd04c310af4f46e867.json"
   },
   {
     "id": "trakt-awardwinners-academy-award-winners-for-best-cinematography-academy-award-winners-for-best-cinematograph",
     "title": "Best Cinematography Winners",
     "url": "giladg/lists/academy-award-winners-for-best-cinematography",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/da6420fab6c2bee75e9cbc47.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/384a8180c387fe17277d7490.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/384a8180c387fe17277d7490.json"
   },
   {
     "id": "trakt-awardwinners-awards-season-2025-awards-season-2025",
     "title": "Awards Season Picks",
     "url": "majeed_pk/lists/awards-season-2025",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/133c73d58a47527c375d3557.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e5cf68cbfe32b0036c1e2ef2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0cc5babfcbef6c63770c60ea.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0cc5babfcbef6c63770c60ea.json"
   },
   {
     "id": "trakt-awardwinners-the-95th-academy-awards-oscars-2023-the-95th-academy-awards-oscars-2023",
     "title": "Oscars 2023",
     "url": "pullsa/lists/the-95th-academy-awards-oscars-2023",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/fc4908136e2776e26f47d066.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1df41cb844115bb238915538.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d108b55878e35b61b6cbd87c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d108b55878e35b61b6cbd87c.json"
   },
   {
     "id": "trakt-awardwinners-academy-award-winners-for-best-sound-academy-award-winners-for-best-sound",
     "title": "Best Sound Winners",
     "url": "giladg/lists/academy-award-winners-for-best-sound",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c7804c078b73724986d35f96.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ed42caf2e1b34154edf95b0d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ed42caf2e1b34154edf95b0d.json"
   },
   {
     "id": "trakt-awardwinners-the-97th-academy-awards-oscars-2025-the-97th-academy-awards-oscars-2025",
     "title": "Oscars 2025",
     "url": "pullsa/lists/the-97th-academy-awards-oscars-2025",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a069b498715674c78f1a17e9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a0e09d38ce0117908c1b3431.json"
-  },
-  {
-    "id": "trakt-awardwinners-oscars-2025-oscars-2025",
-    "title": "Oscars 2025 Winners",
-    "url": "sergeyhist/lists/oscars-2025",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4d8b0dc68662c2d951530199.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/dfa8002dc1bd1e6ddaf8ab7f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b7c1297926ad3aa13bd6407f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b7c1297926ad3aa13bd6407f.json"
   },
   {
     "id": "trakt-awardwinners-afis-100-years-100-movies-10th-anniversary-edition-afi-s-100-years-100-movies-10th-anniver",
     "title": "AFI Top 100",
     "url": "sp1ti/lists/afi-s-100-years-100-movies-10th-anniversary-edition",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0086c8b0512b3d7e358c002b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/723155ef5f85cb7231cad9c3.json"
-  },
-  {
-    "id": "trakt-awardwinners-oscars-2023-oscars-2023",
-    "title": "Oscars 2023 Winners",
-    "url": "sergeyhist/lists/oscars-2023",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b4196ba71e3caa19fe1fc692.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/538f9e8c3c3d078cd35937dd.json"
-  },
-  {
-    "id": "trakt-awardwinners-oscars-2024-oscars-2024",
-    "title": "Oscars 2024 Winners",
-    "url": "sergeyhist/lists/oscars-2024",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/999d959be3bb03e3d07c05b5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d8147744f78fc866fcc488e4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f559d00a612ea3f7d0ada231.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f559d00a612ea3f7d0ada231.json"
   },
   {
     "id": "trakt-awardwinners-the-96th-academy-awards-oscars-2024-the-96th-academy-awards-oscars-2024",
     "title": "Oscars 2024",
     "url": "pullsa/lists/the-96th-academy-awards-oscars-2024",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a1b1ef14e7a44a1e80da90e7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/72635395d390440035ede508.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/471fadb61901c29c53fb54d5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/471fadb61901c29c53fb54d5.json"
   },
   {
     "id": "trakt-awardwinners-the-88th-academy-awards-oscars-2016-the-88th-academy-awards-oscars-2016",
     "title": "Oscars 2016",
     "url": "pullsa/lists/the-88th-academy-awards-oscars-2016",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ff0ea937ddd091ea84051f47.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2d80a2cbd7b81c3d61cc4270.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2fb1e7534e2006dbad92a1ea.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2fb1e7534e2006dbad92a1ea.json"
   },
   {
     "id": "trakt-awardwinners-afis-100-years-100-thrills-afi-s-100-years-100-thrills",
     "title": "AFI Top Thrillers",
     "url": "sp1ti/lists/afi-s-100-years-100-thrills",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/cb632eb06e6746e4f28bc407.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d47ecc9bbb245559652f9fbe.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1b50dc85d00e231e11bdbf2e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1b50dc85d00e231e11bdbf2e.json"
   },
   {
     "id": "trakt-awardwinners-afis-100-years-100-laughts-afi-s-100-years-100-laughts",
     "title": "AFI Top Comedies",
     "url": "sp1ti/lists/afi-s-100-years-100-laughts",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2684799a875fc358809c24f9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/13618a5f8a3cebdd9493a2ee.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d6ae11c17e06a221683e3358.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d6ae11c17e06a221683e3358.json"
   },
   {
     "id": "trakt-awardwinners-bafta---best-film-award-winners-bafta-best-film-award-winners",
     "title": "BAFTA Winners",
     "url": "majeed_pk/lists/bafta-best-film-award-winners",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2336ac2c28c1fee3ba656207.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b885de7b967d3159e3b1f5fc.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5c743c8b684863504c75ac11.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5c743c8b684863504c75ac11.json"
   },
   {
     "id": "trakt-awardwinners-oscars-2026-oscars-2026",
     "title": "Oscars 2026",
     "url": "sergeyhist/lists/oscars-2026",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e75293b2af585f47a01d48ab.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ed21b6cbaf5363f7b8507adf.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4d9e4efe9a49dd8034996698.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4d9e4efe9a49dd8034996698.json"
   },
   {
     "id": "trakt-awardwinners-academy-award-for-best-sound-academy-award-for-best-sound",
     "title": "Oscar Sound Winners",
     "url": "majeed_pk/lists/academy-award-for-best-sound",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/30f44b1397af42cacc618f8c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d325c4ca0999c6952f584f6a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/956398fe44229444bdc04577.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/956398fe44229444bdc04577.json"
   },
   {
     "id": "trakt-awardwinners-the-94th-academy-awards-oscars-2022-the-94th-academy-awards-oscars-2022",
     "title": "Oscars 2022",
     "url": "pullsa/lists/the-94th-academy-awards-oscars-2022",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e75acee1ccde40411562de2f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3660bab4632fbeaa5888d4cf.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8488625b814207ca2031c739.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8488625b814207ca2031c739.json"
   },
   {
     "id": "trakt-awardwinners-afis-100-years-100-passions-top-100-greatest-love-stories-in-american-cinema-afi-s-100-yea",
     "title": "AFI Greatest Love Stories",
     "url": "sp1ti/lists/afi-s-100-years-100-passions-top-100-greatest-love-stories-in-american-cinema",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5faf9b42ccef1c0801cf0118.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/133f6fc081b0abc67751120c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f5f3867e5f6717f8339e635b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f5f3867e5f6717f8339e635b.json"
   },
   {
     "id": "trakt-awardwinners-academy-award-winner-foreign-language-films-academy-award-winner-foreign-language-films",
     "title": "Best Foreign Language Oscar",
     "url": "majeed_pk/lists/academy-award-winner-foreign-language-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f6d98121f944deea5fabee1e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f894a6bce6385390044b4125.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f08f98c315c56c3437056c8a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f08f98c315c56c3437056c8a.json"
   },
   {
     "id": "trakt-awardwinners-best-french-films---césar-award-winners-best-french-films-cesar-award-winners",
     "title": "César Winners",
     "url": "majeed_pk/lists/best-french-films-cesar-award-winners",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/33c82e14b307f9bb010517a1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/828cb6d65a9468c674a89984.json"
-  },
-  {
-    "id": "trakt-awardwinners-oscar-winners-oscar-winners",
-    "title": "Oscar Winners",
-    "url": "zorge88/lists/oscar-winners",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7e64dfe3e32beb610e08bc60.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/44f19034922b18220b162bf7.json"
-  },
-  {
-    "id": "trakt-awardwinners-1970-2026-oscars-best-picture-winners-1970-2026-oscars-best-picture-winners",
-    "title": "Modern Best Picture Winners",
-    "url": "pjcob/lists/1970-2026-oscars-best-picture-winners",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7a2b86edee002d94b1aa66fe.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/bf3fa2bdaaba95a9bd9071d6.json"
-  },
-  {
-    "id": "trakt-awardwinners-88th-academy-awards-winners-88th-academy-awards-winners",
-    "title": "Oscar Night Classics",
-    "url": "movistapp/lists/88th-academy-awards-winners",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d5c47938de0aba9c97fcbacf.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/10b43d66939d630a9d462004.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d005bacf790dea6e0ca984af.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d005bacf790dea6e0ca984af.json"
   },
   {
     "id": "trakt-awardwinners-2022-golden-globes-2022-golden-globes",
     "title": "Golden Globes 2022",
     "url": "pjcob/lists/2022-golden-globes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/7c65e5f00bf0604744c8ac7a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/de68d96c6e0b3da65b46bcad.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a3fbee11648f3884347aa4fc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a3fbee11648f3884347aa4fc.json"
   },
   {
     "id": "trakt-awardwinners-2018-cannes-2018-cannes",
     "title": "Cannes 2018",
     "url": "pjcob/lists/2018-cannes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/30db29bfdef0dd82a1b21189.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/dddbe94d2663d214214f974f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/320b095cb48c7f298f6d6658.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/320b095cb48c7f298f6d6658.json"
   },
   {
     "id": "trakt-awardwinners-the-86th-academy-awards-oscars-2014-the-86th-academy-awards-oscars-2014",
     "title": "Oscars 2014",
     "url": "pullsa/lists/the-86th-academy-awards-oscars-2014",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/667396f8868c3d4d99d312d4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ca60fa6c595af7195c4276a4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3bbeaf12598598f33cdde53c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3bbeaf12598598f33cdde53c.json"
   },
   {
     "id": "trakt-awardwinners-the-89th-academy-awards-oscars-2017-the-89th-academy-awards-oscars-2017",
     "title": "Oscars 2017",
     "url": "pullsa/lists/the-89th-academy-awards-oscars-2017",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/41f3d90c2dae0f38b53ea39b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7807fb6c86222cf5aa3fa1ec.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6c20af60bde72d0f7646b936.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6c20af60bde72d0f7646b936.json"
   },
   {
     "id": "trakt-awardwinners-2019-cannes-2019-cannes",
     "title": "Cannes 2019",
     "url": "pjcob/lists/2019-cannes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d0e04371a93959a66d649e27.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/51c045f97ac36254c6565ea9.json"
-  },
-  {
-    "id": "trakt-awardwinners-academy-awards-best-picture-academy-awards-best-picture",
-    "title": "Best Picture Winners",
-    "url": "twentywashere/lists/academy-awards-best-picture",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/51acde44c239870eab6306b9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/37ba53686e31b4c89de4cbd4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f75f7693b1909eed99d00291.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f75f7693b1909eed99d00291.json"
   },
   {
     "id": "trakt-awardwinners-the-82nd-academy-awards-oscars-2010-the-82nd-academy-awards-oscars-2010",
     "title": "Oscars 2010",
     "url": "pullsa/lists/the-82nd-academy-awards-oscars-2010",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/00a021382c0b6a64b147b43c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3c530bb6cd4948f1a5f6df8c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3e346570c3bfed51c12d2237.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3e346570c3bfed51c12d2237.json"
   },
   {
     "id": "trakt-awardwinners-2021-cannes-2021-cannes",
     "title": "Cannes 2021",
     "url": "pjcob/lists/2021-cannes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/eba5e82f4c32cbf42da44005.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1846a9a0f15b3070c4002f73.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9fe3b80f13f417b3d25c1cc6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9fe3b80f13f417b3d25c1cc6.json"
   },
   {
     "id": "trakt-awardwinners-the-84th-academy-awards-oscars-2012-the-84th-academy-awards-oscars-2012",
     "title": "Oscars 2012",
     "url": "pullsa/lists/the-84th-academy-awards-oscars-2012",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e60aa4be0b7f30b3f08eb3cd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1cff7aac5c8014a2cdbdf827.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/99e5e974e8d00b2feb77eb06.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/99e5e974e8d00b2feb77eb06.json"
   },
   {
     "id": "trakt-awardwinners-the-85th-academy-awards-oscars-2013-the-85th-academy-awards-oscars-2013",
     "title": "Oscars 2013",
     "url": "pullsa/lists/the-85th-academy-awards-oscars-2013",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1ea07d91bdb5c2699af03b12.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/65f5b5d5f0207a3604c7fc27.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/796f62c56bc1eaa385fc647d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/796f62c56bc1eaa385fc647d.json"
   },
   {
     "id": "trakt-awardwinners-cannes-palme-dor-winners-cannes-palme-d-or-winners",
     "title": "Cannes Palme d'Or Winners",
     "url": "zorge88/lists/cannes-palme-d-or-winners",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/333c9b74fa1c977b4ba913c1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c99410b1dff4b246899e2d2c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/70a1c93655e23f1af15854ae.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/70a1c93655e23f1af15854ae.json"
   },
   {
     "id": "trakt-awardwinners-primetime-emmy-awards---outstanding-comedydramavariety-series-winners-primetime-emmy-award",
     "title": "Emmy Award Winners",
     "url": "thefork/lists/primetime-emmy-awards-outstanding-comedy-drama-variety-series-winners",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/39e9142e18940ce24a354784.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d12d8a3e82fe261adce09765.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9b39cf547116452cfee4f37f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9b39cf547116452cfee4f37f.json"
   },
   {
     "id": "trakt-awardwinners-the-83rd-academy-awards-oscars-2011-the-83rd-academy-awards-oscars-2011",
     "title": "Oscars 2011",
     "url": "pullsa/lists/the-83rd-academy-awards-oscars-2011",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0c18a49aee4827bd7ee62b53.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5c88ee48b6fbfa8314879cf4.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9a8233dfaa011a521270f550.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9a8233dfaa011a521270f550.json"
   },
   {
     "id": "trakt-awardwinners-the-87th-academy-awards-oscars-2015-the-87th-academy-awards-oscars-2015-15ad9ede-826a-47fd",
     "title": "Oscars 2015",
     "url": "pullsa/lists/the-87th-academy-awards-oscars-2015-15ad9ede-826a-47fd-a239-ccf7a1f625f4",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0c93ba240262000713ea3c2e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8b419ce0005792301cd0c195.json"
-  },
-  {
-    "id": "trakt-awardwinners-2014-oscars-nominees-2014-oscars-nominees",
-    "title": "Oscars 2014 Nominees",
-    "url": "lish408/lists/2014-oscars-nominees",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2ee1e7faa6f51c52a033134b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/916c49932553f4b07fbe2a4d.json"
-  },
-  {
-    "id": "trakt-awardwinners-2015-oscars-nominees-2015-oscars-nominees",
-    "title": "Oscars 2015 Nominees",
-    "url": "lish408/lists/2015-oscars-nominees",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/599d7b142b86c7f87fd1738c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/fb4e68ccc72608268e37971a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a8529160bee85c8cbcef08ab.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a8529160bee85c8cbcef08ab.json"
   },
   {
     "id": "trakt-awardwinners-2020-cannes-2020-cannes",
     "title": "Cannes 2020",
     "url": "pjcob/lists/2020-cannes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9b9590f29f56d66e26138693.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/86a2c0ea201c6ec3c7d2de18.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c4ad8148b6d3f0a7382e46c3.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c4ad8148b6d3f0a7382e46c3.json"
   },
   {
     "id": "trakt-awardwinners-the-77th-academy-awards-oscars-2005-the-77th-academy-awards-oscars-2005",
     "title": "Oscars 2005",
     "url": "pullsa/lists/the-77th-academy-awards-oscars-2005",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/231d097fa546af3eda79a1f8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6d2dfd451a019d08253b725c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e64276b7ce3ffff1fce2e2ac.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e64276b7ce3ffff1fce2e2ac.json"
   },
   {
     "id": "trakt-awardwinners-the-90th-academy-awards-oscars-2018-the-90th-academy-awards-oscars-2018",
     "title": "Oscars 2018",
     "url": "pullsa/lists/the-90th-academy-awards-oscars-2018",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f570cdb5018c99b492124d6d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f6144d31e38a16e4b62d78f9.json"
-  },
-  {
-    "id": "trakt-awardwinners-2013-oscars-nominees-2013-oscars-nominees",
-    "title": "Oscars 2013 Nominees",
-    "url": "lish408/lists/2013-oscars-nominees",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/690ea4bf9bceba0bff8161b8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/adc1a8987d815e349aba9efc.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/53cc2af66cb21a3e456062be.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/53cc2af66cb21a3e456062be.json"
   },
   {
     "id": "trakt-awardwinners-the-92nd-academy-awards---oscar-nominees-of-2020-the-92nd-academy-awards-oscar-nominees-of",
     "title": "Oscars 2020 Nominees",
     "url": "mri8879/lists/the-92nd-academy-awards-oscar-nominees-of-2020",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/620940f1067f41af3c657870.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/721421f44c2a91a71004470f.json"
-  },
-  {
-    "id": "trakt-awardwinners-2020-oscars-2020-oscars",
-    "title": "Oscars 2020",
-    "url": "pjcob/lists/2020-oscars",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
-    "minRating": 57,
-    "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a21afeaf3383b0aa4c167efa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e22eb399447890832c16bd79.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/556c71008a98d8f54ee6c0f5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/556c71008a98d8f54ee6c0f5.json"
   },
   {
     "id": "trakt-awardwinners-the-68th-academy-awards-oscars-1996-the-68th-academy-awards-oscars-1996",
     "title": "Oscars 1996",
     "url": "pullsa/lists/the-68th-academy-awards-oscars-1996",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/333ca0fea8f2a13611b50b33.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8fd98ad0fca18d6cb45da742.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/972f5a378d7d83e97f37228c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/972f5a378d7d83e97f37228c.json"
   },
   {
     "id": "trakt-awardwinners-the-79th-academy-awards-oscars-2007-the-79th-academy-awards-oscars-2007",
     "title": "Oscars 2007",
     "url": "pullsa/lists/the-79th-academy-awards-oscars-2007",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f18850670c58839d9ee2c388.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b3fa72f5158cacadc26f8503.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0368f626ae8e6064a5d4e782.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0368f626ae8e6064a5d4e782.json"
   },
   {
     "id": "trakt-awardwinners-the-81st-academy-awards-oscars-2009-the-81st-academy-awards-oscars-2009",
-    "title": "Your Next Watch",
+    "title": "Oscars 2009",
     "url": "pullsa/lists/the-81st-academy-awards-oscars-2009",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1970,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/af8df7778c33617b5e5d05f3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f5c1e9b3a9782213c0d77ad7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8d7520c5f8bc6eaa1797b6da.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8d7520c5f8bc6eaa1797b6da.json"
   }
 ]

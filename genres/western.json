@@ -4,87 +4,87 @@
     "title": "Western Movies",
     "url": "canconfirm/lists/westerns",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0292796cfba8a598119d160d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ffcc7bfe1be00990c60e058e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/bdab60ace917494345966692.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/bdab60ace917494345966692.json"
   },
   {
     "id": "trakt-western-western-western",
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/western",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0c7ce4641fdfa4520536e34c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5e7d887e77b1492e44981dec.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/dba0c4bb5bc7461c9773dd27.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/dba0c4bb5bc7461c9773dd27.json"
   },
   {
     "id": "trakt-western-western-top-100-movies---rotten-tomatoes-western-top-100-movies-rotten-tomatoes",
     "title": "Acclaimed Westerns",
     "url": "majeed_pk/lists/western-top-100-movies-rotten-tomatoes",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9c4776d323193d297a50ab89.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ef9b2b10253d22258cf174ba.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/48012f3e7ac4d59c17f83fd3.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/48012f3e7ac4d59c17f83fd3.json"
   },
   {
     "id": "trakt-western-western---spaghetti-westerns-500-films-western-spaghetti-westerns-500-films",
     "title": "Spaghetti Westerns",
     "url": "majeed_pk/lists/western-spaghetti-westerns-500-films",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8cbba85126978946abf78547.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/8caa45074d4d4123a9c1f312.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/27a51944570470c25edb8509.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/27a51944570470c25edb8509.json"
   },
   {
     "id": "trakt-western-spaghetti-westerns-spaghetti-westerns",
     "title": "Italian Westerns",
     "url": "del74/lists/spaghetti-westerns",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/874d9953dd7e549fa75e03c1.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9510ae111831e8a0fea560a7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/59b48f3ab518b685d6c9db7f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/59b48f3ab518b685d6c9db7f.json"
   },
   {
     "id": "trakt-western-westerns-of-the-wild-wild-west-westerns-of-the-wild-wild-west",
     "title": "Wild West Adventures",
     "url": "mattm382/lists/westerns-of-the-wild-wild-west",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b1c39d548ed498c8632ce6b9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6d9882d18666ea16a0736a30.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/b239f3e5e48ee1dd73cb634c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/b239f3e5e48ee1dd73cb634c.json"
   },
   {
     "id": "trakt-western-western-101-picks-western",
     "title": "Classic Westerns",
     "url": "jtucci/lists/western",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bf990d57b6eecf46c6af6801.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/76876e1c5d08565c0a97e501.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5a5cb8830b00e904592348ec.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5a5cb8830b00e904592348ec.json"
   },
   {
     "id": "trakt-western-ranker-top-western-movies-ranker-top-western-movies",
     "title": "Your Next Watch",
     "url": "kayaaron13/lists/ranker-top-western-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1950,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0dff999f97c4432ebddbda14.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/04d8e183a30a4a4351b8a342.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/4719a7ea8a17d157a3a9b98d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/4719a7ea8a17d157a3a9b98d.json"
   }
 ]

@@ -4,161 +4,152 @@
     "title": "The Cartoon Club",
     "url": "https://mdblist.com/lists/kylemillican/kids-cartoon-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/54d2abc123c84a701afc7e22.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1cdc4e52000b5cff90c4787c.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ac90872500e4fd5cd75f367d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ac90872500e4fd5cd75f367d.json"
   },
   {
     "id": "kids-kaoxt-dreamwork-shows",
     "title": "Dragons & Dreamers",
     "url": "https://mdblist.com/lists/kaoxt/dreamwork-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/88798b46e0da7483e89c7825.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a8f395764c755846632d489b.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d22356711947ead450e43ce5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d22356711947ead450e43ce5.json"
   },
   {
     "id": "kids-mrspacegoose-disney-junior-tv",
     "title": "Little Friends, Big Days",
     "url": "https://mdblist.com/lists/mrspacegoose/disney-junior-tv",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/dd6c6f551b2120c3445962df.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d0c16ae0d28d3bf217788eb4.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/af17124b10be31c8e6a57359.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/af17124b10be31c8e6a57359.json"
   },
   {
     "id": "kids-linvo-kids-series-tv-y",
     "title": "Small Steps, Big Smiles",
     "url": "https://mdblist.com/lists/linvo/kids-series-tv-y",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/5816347fe640a7eaffee15ae.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/742b628b3bd591ae2a07f65f.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e88731a22fb5af1309703816.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e88731a22fb5af1309703816.json"
   },
   {
     "id": "kids-linvo-kids-series-tv-y7",
     "title": "Ready, Set, Adventure!",
     "url": "https://mdblist.com/lists/linvo/kids-series-tv-y7",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9ddc869640f3d2e4864ca959.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/3f068d726ba2deef5d098130.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9967a30e4108a43ff504691e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9967a30e4108a43ff504691e.json"
   },
   {
     "id": "kids-p1ratepaul-nickelodeon-shows",
     "title": "Nick & the Gang",
     "url": "https://mdblist.com/lists/p1ratepaul/nickelodeon-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/25fdd63f2f7da86016e46251.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/089b1d5c878703e228d979f5.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/32a5f821629545e0343ce875.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/32a5f821629545e0343ce875.json"
   },
   {
     "id": "kids-thecannyvalley-shows-with-animals",
     "title": "Furry, Feathered & Fantastic",
     "url": "https://mdblist.com/lists/thecannyvalley/shows-with-animals",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/47496f1e62eb2dc2f558f804.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/538b3bf993f3ea906ba8484e.json"
-  },
-  {
-    "id": "kids-keitaro26-pokemon",
-    "title": "Catch Your Next Adventure",
-    "url": "https://mdblist.com/lists/keitaro26/pokemon",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0d6e8851138069c50c757808.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/1bbf4ef93d98e6756e7bf60f.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/91b4a41b2342ba30809d2f5f.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/91b4a41b2342ba30809d2f5f.json"
   },
   {
     "id": "kids-familytv133-family-kids-english-tv-showsrated-g-pg",
     "title": "The Family TV Lounge",
     "url": "https://mdblist.com/lists/familytv133/family-kids-english-tv-showsrated-g-pg",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/546a8c48943ee170ee7346a4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f13ac298ed02458847e06bb1.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8dcee36bd14fbb0640a376ea.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8dcee36bd14fbb0640a376ea.json"
   },
   {
     "id": "kids-awesomeaustn-disney-channel-shows",
     "title": "After-School Stories",
     "url": "https://mdblist.com/lists/awesomeaustn/disney-channel-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3ff5ae7cd8a15c79f873c3d9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/4794bf8528160625d5401d12.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7c157da20fe81778092aee27.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7c157da20fe81778092aee27.json"
   },
   {
     "id": "kids-ku20000-netflix-kids-200",
     "title": "Netflix Collection",
     "url": "https://mdblist.com/lists/ku20000/netflix-kids-200",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6cfd32078ae8d3fa367b6ef0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d8bbeb1ddad3c1fc569c8990.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/779dfe7985174a1547b9ad93.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/779dfe7985174a1547b9ad93.json"
   },
   {
     "id": "kids-unknown52-kids-tv-cartoon-network",
     "title": "Cartoon Network Collection",
     "url": "https://mdblist.com/lists/unknown52/kids-tv-cartoon-network",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a0979a502188b7148cfaf633.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d2ef7722d6886f2d22b8b211.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ae3907404981b14fc8c58825.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ae3907404981b14fc8c58825.json"
   },
   {
     "id": "kids-thegreatguru-pbs-kids",
     "title": "PBS Collection",
     "url": "https://mdblist.com/lists/thegreatguru/pbs-kids",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/fdf40c2eec30085ea018ea38.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d1621e6d852bc1c845724272.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7169e0b96581c1c69cb1c040.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7169e0b96581c1c69cb1c040.json"
   },
   {
     "id": "kids-top-tv-shows",
     "title": "Small-Screen Standouts",
     "url": "mrspacegoose/lists/kids-top-tv-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bc186d08d55b69ac4f7cb533.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c6ef599a6da168c064e93d9a.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ea87752dafe8553d6c5ff3b2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ea87752dafe8553d6c5ff3b2.json"
   },
   {
     "id": "trakt-trending-kids-shows",
     "title": "The Playground Buzz",
     "url": "japante/lists/trending-kids-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0eea51b4444d9ae1a2f4c3c2.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f63ee90a7d7041d05fbc169d.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/dcaf040a35978d1908bdb1d6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/dcaf040a35978d1908bdb1d6.json"
   },
   {
     "id": "trakt-more-trending-kids-shows",
     "title": "What the Kids Are Talking About",
     "url": "tvgeniekodi/lists/trending-kids-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/13722d5fc006b085c2de717b.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e7ebf6463dc75a27890f782d.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2417a53bafb099622038a21a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2417a53bafb099622038a21a.json"
   },
   {
     "id": "trakt-popular-children-and-family",
     "title": "Together on the Small Screen",
     "url": "galacticboy/lists/popular-children-and-family",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/17f2b226d4e4c89ddafe72af.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a1402385f00e1d75d9b58eb7.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2d81b0c4d834320a835f8f41.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2d81b0c4d834320a835f8f41.json"
   },
   {
     "id": "trakt-kids-shows",
     "title": "Just One More Episode",
     "url": "drinfernoo/lists/kids-shows",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9b3b977ce102ebd7af20108a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/708947bb1c54a156fce364b7.json"
+    "traktSortBy": null,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2cfbc732f5be38fdba1e7e60.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2cfbc732f5be38fdba1e7e60.json"
   }
 ]

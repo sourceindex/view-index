@@ -4,87 +4,87 @@
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/war",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/787261f48335b5cfd800e6bc.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/eeaaf4f56e6cb035a21ae49b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3548c7b2b36e327f4f3d83f6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3548c7b2b36e327f4f3d83f6.json"
   },
   {
     "id": "trakt-war-war-131-picks-war",
     "title": "War Movies",
     "url": "canconfirm/lists/war",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e3ba0236f3e270c23edbf08f.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7e9680570126c78d87d24a88.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e399dcd2781d8871a2975a93.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e399dcd2781d8871a2975a93.json"
   },
   {
     "id": "trakt-war-world-war-ii-films-and-tv-world-war-ii-films-and-tv",
     "title": "World War II Films",
     "url": "majeed_pk/lists/world-war-ii-films-and-tv",
-    "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ada7d7972a4f6fec7f9f683a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/603d9fcad9ba41d3ffaf940d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/15129a6584d6a226d6fde983.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/15129a6584d6a226d6fde983.json"
   },
   {
     "id": "trakt-war-wwii-tv-series-wwii-tv-series",
     "title": "War TV Shows",
     "url": "majeed_pk/lists/wwii-tv-series",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/357919f6c184d00170a52a8a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/b04f5d7fa85ae11eedf6b8a6.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fc3365974642e0d96de9c87a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fc3365974642e0d96de9c87a.json"
   },
   {
     "id": "trakt-war-genre-war-1000-titles-1950-2013-genre-war-1000-titles-1950-2013",
     "title": "Classic War Films",
     "url": "xilfneps/lists/genre-war-1000-titles-1950-2013",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/af1fc31bc994108303b41a46.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6ca1b74f5a9ccc54c7d6e7f9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d93c5c8a7f1b31e1dfa6c4e3.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d93c5c8a7f1b31e1dfa6c4e3.json"
   },
   {
     "id": "trakt-war-ranker-the-best-war-movies-ever-made-ranker-the-best-war-movies-ever-made",
     "title": "Greatest War Films",
     "url": "kayaaron13/lists/ranker-the-best-war-movies-ever-made",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/29ee4fafd007a302568e20cf.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e896e6726df07422b139bb62.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c2ede3da0b534e553b45cb27.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c2ede3da0b534e553b45cb27.json"
   },
   {
     "id": "trakt-war-war-104-picks-war",
     "title": "Handpicked War Films",
     "url": "jtucci/lists/war",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1be1ef0e2040c70c489d8329.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e382ab65fe4ade88dd47146a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/6169ea466b644d9b714ca15b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/6169ea466b644d9b714ca15b.json"
   },
   {
     "id": "trakt-war-war-war-war-war-war-war",
     "title": "Epic War Movies",
     "url": "marcelocastanheira/lists/war-war-war",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1960,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ad7615cfdb37e1e2c11be20c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/81642ca93310770796501622.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fc7a955b7fdd804cc881f037.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fc7a955b7fdd804cc881f037.json"
   }
 ]

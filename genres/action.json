@@ -4,208 +4,208 @@
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/action",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/65d52d5aca3b975ce2d41c38.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/04b4b9ad0841fb1e9d73de12.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a8053b690c0ecac3d2f1f026.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a8053b690c0ecac3d2f1f026.json"
   },
   {
     "id": "trakt-action-asian-martial-arts-asian-martial-arts",
     "title": "Martial Arts",
     "url": "hammers-lists/lists/asian-martial-arts",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d0a35bb8dec7fbcff67baeff.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/20bfc97b0106bd536a182612.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c24687e825dd189dfa822dda.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c24687e825dd189dfa822dda.json"
   },
   {
     "id": "trakt-action-actionshooter-movies-action-shooter-movies",
     "title": "Action Movies",
     "url": "ricksanchez/lists/action-shooter-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/0170c5212025102f88edd4b3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/6b0648c4ba605da94648809d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/02c7dc42f60c922973893b18.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/02c7dc42f60c922973893b18.json"
   },
   {
     "id": "trakt-action-hollywood-martial-arts-hollywood-martial-arts",
     "title": "Hollywood Martial Arts",
     "url": "hammers-lists/lists/hollywood-martial-arts",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/338dc4995977507363121956.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/d203184e517bb6c34d53ea07.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/928f71ab6ade5631b5748ef0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/928f71ab6ade5631b5748ef0.json"
   },
   {
     "id": "trakt-action-martial-arts---the-top-250-greatest-movies-of-all-time-martial-arts-the-top-250-greatest-m",
     "title": "Greatest Martial Arts Films",
     "url": "majeed_pk/lists/martial-arts-the-top-250-greatest-movies-of-all-time",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/ea8ebe38df05c1a234cfb411.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2df4a81e4997968de26ca8fa.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/576c7fbe346c79c9256b9a8b.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/576c7fbe346c79c9256b9a8b.json"
   },
   {
     "id": "trakt-action-action-movies-action-movies",
     "title": "The Action Vault",
     "url": "caspian024/lists/action-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/857b67b6e0e4a9f0f9abbf87.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/f6c250614fc377fb0a1798a7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a71f98a778943333003a5659.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a71f98a778943333003a5659.json"
   },
   {
     "id": "trakt-action-action-179-picks-action",
     "title": "Handpicked Action",
     "url": "jtucci/lists/action",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/945d86ee4e57d0a967fc4b18.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/207f2061f984c4ca8951284f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e1a832f2f2df04ad332c4af0.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e1a832f2f2df04ad332c4af0.json"
   },
   {
     "id": "trakt-action-martial-arts_-awesome-martial-arts-movies-martial-arts_-awesome-martial-arts-movies",
     "title": "Awesome Martial Arts",
     "url": "moses456/lists/martial-arts_-awesome-martial-arts-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d5d2d7f32ecd67e868bd8eb5.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ad2955f873d49d1a48159b95.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1fbb486262f1dbae55630e2d.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1fbb486262f1dbae55630e2d.json"
   },
   {
     "id": "trakt-action-snow-action-snow-action",
     "title": "Action Comedies",
     "url": "benfranklin/lists/snow-action",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c1da27a079e5c2047d383b58.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/765fb6024c67b80f091ec98c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/436e787277985a0a9156e44a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/436e787277985a0a9156e44a.json"
   },
   {
     "id": "trakt-action-action-80s-style-action-80s-style",
     "title": "1980s Action Classics",
     "url": "marcelocastanheira/lists/action-80s-style",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d7b3379bbd6a462127863fde.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/db68bc6fcee866b466efc6db.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2d8c57b0b62b14e8fcc07f14.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2d8c57b0b62b14e8fcc07f14.json"
   },
   {
     "id": "trakt-action-action-1980s-action-1980s",
     "title": "1980s Action",
     "url": "blom-00/lists/action-1980s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9fa1bfd9ca58d31e0f811963.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/0e129b73824a41483c0ffe5b.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/777b5665cb9a5d656260b2bf.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/777b5665cb9a5d656260b2bf.json"
   },
   {
     "id": "trakt-action-martial-arts_-the-top-250-greatest-martial-arts-mo-martial-arts_-the-top-250-greatest-mart",
     "title": "Essential Martial Arts",
     "url": "moses456/lists/martial-arts_-the-top-250-greatest-martial-arts-mo",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/b03e752efa162fa4381e259a.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9cebe4085a25610f7ad9b06f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9d9e5fd9f8bec70acb36fdb2.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9d9e5fd9f8bec70acb36fdb2.json"
   },
   {
     "id": "trakt-action-action-217-picks-action",
     "title": "Blockbuster Action",
     "url": "29zombies/lists/action",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d7a0ceb7bdf85480654ff374.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c0e79ba534586fd127f64b11.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3376a689e844a7ec8ab038fe.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3376a689e844a7ec8ab038fe.json"
   },
   {
     "id": "trakt-action-action-tv-action-tv",
     "title": "Action TV Shows",
     "url": "caspian024/lists/action-tv",
     "catalogType": "traktTv",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/6b3dd93666dad0434b975957.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9849f75a8fa9c61061a0e47d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5c574b7516f088762e300bf8.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5c574b7516f088762e300bf8.json"
   },
   {
     "id": "trakt-action-action-1990s-action-1990s",
     "title": "1990s Action",
     "url": "blom-00/lists/action-1990s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/86705f81dd27e6ee875f425e.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/9624057fc942e6c3409166f5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ccef715ca90f54b2f51c73d4.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ccef715ca90f54b2f51c73d4.json"
   },
   {
     "id": "trakt-action-action-2000s-action-2000s",
     "title": "2000s Action",
     "url": "blom-00/lists/action-2000s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d7a1a793a747299554477865.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/bca363e0c30ce3fba84ad883.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/94d1ee00aba01e3fa05abd1e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/94d1ee00aba01e3fa05abd1e.json"
   },
   {
     "id": "trakt-action-fighting-martial-arts-fighting-martial-arts",
     "title": "Fighting & Martial Arts",
     "url": "29zombies/lists/fighting-martial-arts",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/1a363b7538cd0e27171c35a4.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/12df837b1e1c935734d4c05a.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/fd499879ccfef74e666ffb21.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/fd499879ccfef74e666ffb21.json"
   },
   {
     "id": "trakt-action-action-2010s-action-2010s",
     "title": "2010s Action",
     "url": "blom-00/lists/action-2010s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/80c4e96a7034c611b6705a1c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/038836e52ee5290db126d71d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/05b9b0d81d0de4e1eed253ac.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/05b9b0d81d0de4e1eed253ac.json"
   },
   {
     "id": "trakt-action-action-favorites-ranked-action-favorites-ranked",
     "title": "Your Next Watch",
     "url": "acoucalancha/lists/action-favorites-ranked",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/4cfe0e162850e87e31a0c4af.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/82418fa76ec6d1cf34698d39.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a2743cef5e1df62882192062.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a2743cef5e1df62882192062.json"
   }
 ]

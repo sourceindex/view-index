@@ -4,208 +4,208 @@
     "title": "Today's Top Picks for You",
     "url": "movistapp/lists/thriller",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/97bd5039d4c7b48d78247c1d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/c4ea1dfef162e584815dcbb5.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ce85ad1cd9038aadad9c9860.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ce85ad1cd9038aadad9c9860.json"
   },
   {
     "id": "trakt-thriller-psychological-thrillers-psychological-thrillers",
     "title": "Psychological Thrillers",
     "url": "majeed_pk/lists/psychological-thrillers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/59c40cf265fef0fb4e1266ef.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/aaf6ece7499e277600796ea6.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c9da3fc4c3d6ed434ca54eec.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c9da3fc4c3d6ed434ca54eec.json"
   },
   {
     "id": "trakt-thriller-top-200-psychological-thrillers-top-200-psychological-thrillers",
     "title": "Essential Psychological Thrillers",
     "url": "majeed_pk/lists/top-200-psychological-thrillers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f8f335955d7c0a9c365d23f3.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/e25dae4dc35ec8788f877830.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/5b7397d3c33f0e34b8e7fd9c.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/5b7397d3c33f0e34b8e7fd9c.json"
   },
   {
     "id": "trakt-thriller-thriller-movies-thriller-movies",
     "title": "Thriller Movies",
     "url": "majeed_pk/lists/thriller-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d1b468813508906fd736ffc0.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5b4b9b4b971a7e1c938844e0.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/d9ea892d0b389b230a046e57.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d9ea892d0b389b230a046e57.json"
   },
   {
     "id": "trakt-thriller-political-thrillers-conspiracy-espionage-terror-political-thrillers-conspiracy-espionage-t",
     "title": "Conspiracy Thrillers",
     "url": "majeed_pk/lists/political-thrillers-conspiracy-espionage-terror",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/19683f673989bb78bcd9bbec.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/39bdd235f84dad827a49caa9.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/693b267cab57ac943c2f3fa5.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/693b267cab57ac943c2f3fa5.json"
   },
   {
     "id": "trakt-thriller-thriller-117-picks-thriller",
     "title": "Handpicked Thrillers",
     "url": "jtucci/lists/thriller",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/733e9944512ef5b1109cf170.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/840fc716a2a728fc4e41ac33.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/85dba8a50ea8ce0cae547343.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/85dba8a50ea8ce0cae547343.json"
   },
   {
     "id": "trakt-thriller-psychological-thrillers-202-picks-psychological-thrillers",
     "title": "Mind-Bending Thrillers",
     "url": "istoit/lists/psychological-thrillers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/9834ea4197a0bb3d6a9bff22.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a81c3bd488a62605b2315054.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a44e2b3905291dd580a3dfa1.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a44e2b3905291dd580a3dfa1.json"
   },
   {
     "id": "trakt-thriller-legal-dramas-legal-thrillers-legal-dramas-legal-thrillers",
     "title": "Legal & Courtroom Thrillers",
     "url": "twentywashere/lists/legal-dramas-legal-thrillers",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/8200e6af0f6f1630dff0f652.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cce1845b68b38e3bed0c4fd7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/9dbc273648b14621c11834e6.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/9dbc273648b14621c11834e6.json"
   },
   {
     "id": "trakt-thriller-twisted-plots-and-psychological-mindfucks-twisted-plots-and-psychological-mindfucks",
     "title": "Twisted Psychological Thrillers",
     "url": "29zombies/lists/twisted-plots-and-psychological-mindfucks",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/2a97840a42ba9dcecb1e7acd.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/78bf3a0d393219e09d9d5b3d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0beab96b1aeb6acb119c1698.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0beab96b1aeb6acb119c1698.json"
   },
   {
     "id": "trakt-thriller-thriller-1990s-thriller-1990s",
     "title": "1990s Thrillers",
     "url": "blom-00/lists/thriller-1990s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/3a746a8c932b4a38280a8ad7.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/a230b62b0a10e0f63fa616ad.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/17fa25829395961ba3136238.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/17fa25829395961ba3136238.json"
   },
   {
     "id": "trakt-thriller-thriller-2000s-thriller-2000s",
     "title": "2000s Thrillers",
     "url": "blom-00/lists/thriller-2000s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/88ebb4be3d0db60bbfbb0efa.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/ff19a6e838ae97ea2eab4bb7.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/52ed51d78533614c0033cd92.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/52ed51d78533614c0033cd92.json"
   },
   {
     "id": "trakt-thriller-thriller-2010s-thriller-2010s",
     "title": "2010s Thrillers",
     "url": "blom-00/lists/thriller-2010s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/f7e5085081a12d0896aee747.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/403d11165d4dc0a0e4305384.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/e22c725dcf8904ef8b6e68cc.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/e22c725dcf8904ef8b6e68cc.json"
   },
   {
     "id": "trakt-thriller-action-thriller-not-on-netflixprime-action-thriller-not-on-netflix-prime",
     "title": "Action Thrillers",
     "url": "amazing-journey/lists/action-thriller-not-on-netflix-prime",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/241fdbd9cda70b2ba3a86fda.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/96c9d92e6ca93d9b34685ae2.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/1ef81934d8a9b40515f79c95.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/1ef81934d8a9b40515f79c95.json"
   },
   {
     "id": "trakt-thriller-genre-thriller-2600-titles-1970-2013-genre-thriller-2600-titles-1970-2013",
     "title": "Classic Thriller Films",
     "url": "xilfneps/lists/genre-thriller-2600-titles-1970-2013",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/a7d8727e262fa24f075bc00c.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/da52a19d6d93ee4ae8a4db20.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/c5b43ec4abfabd12120d177a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/c5b43ec4abfabd12120d177a.json"
   },
   {
     "id": "trakt-thriller-thriller-1980s-thriller-1980s",
     "title": "1980s Thrillers",
     "url": "blom-00/lists/thriller-1980s",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/e5ad48357b0d4627a4e95ced.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/71a702bce8aa66b2ed8ac357.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/100966546b83f624c8b88b93.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/100966546b83f624c8b88b93.json"
   },
   {
     "id": "trakt-thriller-crime-thrillers-thriller-movies",
     "title": "Crime Thrillers",
     "url": "caspian024/lists/thriller-movies",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/c85731d7b9fc0bd8d37468b9.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/2322d6571fc00f0263e0a65f.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/65adf71345bb96a4369154fb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/65adf71345bb96a4369154fb.json"
   },
   {
     "id": "trakt-thriller-actionthriller-action-thriller",
     "title": "Action & Suspense",
     "url": "miester433/lists/action-thriller",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/bfdbaab93332c2eb89095c36.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/7000d9e00821237f4cbbe15c.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/453555b44f142ad47b45e06a.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/453555b44f142ad47b45e06a.json"
   },
   {
     "id": "trakt-thriller-sexy-thrillers-sexy-thrillers",
     "title": "Seductive Thrillers",
     "url": "amohr/lists/sexy-thrillers",
-    "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "catalogType": "traktMixed",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/eff9144988fbd5bce2a3d673.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/cd43bcdb1cf27a2738b89617.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/251b5710f69e3bdf0172d01e.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/251b5710f69e3bdf0172d01e.json"
   },
   {
     "id": "trakt-thriller-psychological-horror-films-psychological-horror-films-copy",
     "title": "Psychological Horror",
     "url": "kayaaron13/lists/psychological-horror-films-copy",
     "catalogType": "traktMovie",
-    "traktSortBy": "random",
+    "traktSortBy": null,
     "minRating": 57,
     "minYear": 1980,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/lists/d3e804c6a825d6b757ca96d6.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/rows/5d9fbaa9f532041ac62e076e.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f459ebacc49b33d79b38bf08.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f459ebacc49b33d79b38bf08.json"
   }
 ]
