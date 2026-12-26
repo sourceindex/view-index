@@ -33,17 +33,6 @@
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0f5f5d9c122e529737fc15d5.json"
   },
   {
-    "id": "trakt-documentary-history-documentaries-history-documentaries",
-    "title": "Historical Documentaries",
-    "url": "hammers-lists/lists/history-documentaries",
-    "catalogType": "traktMixed",
-    "traktSortBy": null,
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ceb9e3fb4b819fa1c1596807.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ceb9e3fb4b819fa1c1596807.json"
-  },
-  {
     "id": "trakt-documentary-sports-documentary-series-film-sports-documentary-series-film",
     "title": "Sports Documentaries",
     "url": "lish408/lists/sports-documentary-series-film",

@@ -1,5 +1,16 @@
 [
   {
+    "id": "trakt-animation-walt-disney-animated-feature-films-walt-disney-animated-feature-films",
+    "title": "Today's Top Picks for You",
+    "url": "movistapp/lists/walt-disney-animated-feature-films",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1990,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0321f86acc508d9e8c699cda.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0321f86acc508d9e8c699cda.json"
+  },
+  {
     "id": "trakt-animation-disney-disney",
     "title": "Disney Animated",
     "url": "hammers-lists/lists/disney",
@@ -9,17 +20,6 @@
     "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/de91ee6107b9a1275da3d2ae.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/de91ee6107b9a1275da3d2ae.json"
-  },
-  {
-    "id": "trakt-animation-pixar-feature-films-pixar-feature-films",
-    "title": "Pixar Movies",
-    "url": "draackje/lists/pixar-feature-films",
-    "catalogType": "traktMovie",
-    "traktSortBy": null,
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/3dcad0a4c276da881321f328.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/3dcad0a4c276da881321f328.json"
   },
   {
     "id": "trakt-animation-animation-animation",
@@ -206,6 +206,17 @@
     "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8ac1b8a4a4981645b517ba58.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8ac1b8a4a4981645b517ba58.json"
+  },
+  {
+    "id": "trakt-animation-pixar-movies-pixar-movies",
+    "title": "Pixar Essentials",
+    "url": "linaspurinis/lists/pixar-movies",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1990,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/46909ce18fbd9f8c42413eba.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/46909ce18fbd9f8c42413eba.json"
   },
   {
     "id": "trakt-animation-animations-16-animations-16",

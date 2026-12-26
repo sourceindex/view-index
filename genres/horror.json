@@ -154,6 +154,17 @@
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/aa96401e67cb8684d0259dae.json"
   },
   {
+    "id": "trakt-horror-troma-horror-troma-horror",
+    "title": "Cult Horror",
+    "url": "canadutchy/lists/troma-horror",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1970,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a4d23230a57af3d2c05e8b68.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a4d23230a57af3d2c05e8b68.json"
+  },
+  {
     "id": "trakt-horror-horror-458-picks-horror",
     "title": "Classic Horror",
     "url": "by-ahj/lists/horror",
