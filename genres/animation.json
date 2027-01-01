@@ -33,6 +33,17 @@
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7a1ad2382bca26d18b612f23.json"
   },
   {
+    "id": "trakt-animation-dreamworks-feature-films-dreamworks-feature-films",
+    "title": "DreamWorks Films",
+    "url": "draackje/lists/dreamworks-feature-films",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1990,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8a219beb8206eb2a22dbb721.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8a219beb8206eb2a22dbb721.json"
+  },
+  {
     "id": "trakt-animation-animation-199-picks-animation",
     "title": "Family Animation",
     "url": "movistapp/lists/animation",
@@ -64,17 +75,6 @@
     "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2d4abbb9ca849ff6600a28f9.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2d4abbb9ca849ff6600a28f9.json"
-  },
-  {
-    "id": "trakt-animation-dreamworks-animation-40-picks-dreamworks-animation",
-    "title": "DreamWorks Collection",
-    "url": "donxy/lists/dreamworks-animation",
-    "catalogType": "traktMovie",
-    "traktSortBy": null,
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/ab37d4ef6f260274ec3ddfe8.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/ab37d4ef6f260274ec3ddfe8.json"
   },
   {
     "id": "trakt-animation-adult-cartoons-adult-cartoons",
@@ -272,17 +272,6 @@
     "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/a7eabcb149823c1648281259.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/a7eabcb149823c1648281259.json"
-  },
-  {
-    "id": "trakt-animation-classics---walt-disney-animation-studios-feature-films-collection-classics-walt-disney-ani",
-    "title": "Disney Classics Collection",
-    "url": "pullsa/lists/classics-walt-disney-animation-studios-feature-films-collection",
-    "catalogType": "traktMovie",
-    "traktSortBy": null,
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/0ea54c9e1d642b25723dfb38.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/0ea54c9e1d642b25723dfb38.json"
   },
   {
     "id": "trakt-animation-childhood-cartoons-childhood-cartoons",

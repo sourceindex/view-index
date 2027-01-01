@@ -1,5 +1,16 @@
 [
   {
+    "id": "trakt-anime-studio-ghibli-feature-films-studio-ghibli-feature-films",
+    "title": "Studio Ghibli",
+    "url": "draackje/lists/studio-ghibli-feature-films",
+    "catalogType": "traktMovie",
+    "traktSortBy": null,
+    "minRating": 57,
+    "minYear": 1990,
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2fb23950538a31a3780800bb.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2fb23950538a31a3780800bb.json"
+  },
+  {
     "id": "trakt-anime-100-animes-to-watch-before-you-die-100-animes-to-watch-before-you-die",
     "title": "Essential Anime",
     "url": "rfsbraz/lists/100-animes-to-watch-before-you-die",
@@ -75,17 +86,6 @@
     "minYear": 1990,
     "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/2ceca2e0117a2cca17db0655.json",
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/2ceca2e0117a2cca17db0655.json"
-  },
-  {
-    "id": "trakt-anime-studio-ghibli-movies-studio-ghibli-movies",
-    "title": "Ghibli Masterpieces",
-    "url": "yoru14/lists/studio-ghibli-movies",
-    "catalogType": "traktMovie",
-    "traktSortBy": null,
-    "minRating": 57,
-    "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/f1ef65aafabcd5bd16fe2587.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/f1ef65aafabcd5bd16fe2587.json"
   },
   {
     "id": "trakt-anime-anime-movies-anime-movies",
