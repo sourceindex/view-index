@@ -132,15 +132,15 @@
     "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/d632f7f5834f41c671490887.json"
   },
   {
-    "id": "trakt-family-disney-pixar-disney-pixar",
-    "title": "Disney Movies",
-    "url": "strangerer/lists/disney-pixar",
+    "id": "trakt-family-pixar-pixar",
+    "title": "Pixar Picks",
+    "url": "madmapper/lists/pixar",
     "catalogType": "traktMovie",
     "traktSortBy": null,
     "minRating": 57,
     "minYear": 1990,
-    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/7729a779325695108c69d20d.json",
-    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/7729a779325695108c69d20d.json"
+    "preparedUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/lists/8423c56a3ad29adf0d7df170.json",
+    "rowUrl": "https://raw.githubusercontent.com/sourceindex/view-index/main/prepared/curated/rows/8423c56a3ad29adf0d7df170.json"
   },
   {
     "id": "trakt-family-time-to-believe---disney-live-action-films-collection-time-to-believe-disney-live-action-f",
